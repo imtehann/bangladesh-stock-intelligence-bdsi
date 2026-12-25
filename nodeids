@@ -1,0 +1,20 @@
+[
+  "tests/test_app.py::test_dashboard_pages",
+  "tests/test_report_readers.py::test_economy_reader",
+  "tests/test_report_readers.py::test_square_archive_uses_latest_report",
+  "tests/test_report_readers.py::test_square_table_reader",
+  "tests/test_research.py::test_adverse_audit_overrides_average",
+  "tests/test_research.py::test_backtest_is_point_in_time_and_cost_sensitive",
+  "tests/test_research.py::test_calculations",
+  "tests/test_research.py::test_cheap_declining_company_is_flagged",
+  "tests/test_research.py::test_import_requires_provenance",
+  "tests/test_research.py::test_missing_data_not_invented",
+  "tests/test_research.py::test_no_future_financials",
+  "tests/test_research.py::test_quality_requires_reviewed_audit",
+  "tests/test_research.py::test_ratios_preserve_missing_and_invalid_denominators",
+  "tests/test_research.py::test_screen_flags",
+  "tests/test_sources.py::test_bb_index_parser",
+  "tests/test_sources.py::test_bsec_parser_and_provenance",
+  "tests/test_sources.py::test_changed_records_are_not_silently_overwritten",
+  "tests/test_sources.py::test_failed_source_preserves_data_and_records_failure"
+]
