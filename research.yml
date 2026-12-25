@@ -1,0 +1,42 @@
+name: BDSI scheduled research
+on:
+  schedule:
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Research schedule to run
+        required: true
+        type: choice
+        options:
+          - daily
+          - weekly
+          - monthly
+          - market
+jobs:
+  research:
+    if: ${{ vars.BDSI_FREE_USAGE_CONFIRMED == 'yes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install research dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Update research records
+        id: update
+        env:
+          REQUESTED_MODE: ${{ inputs.mode }}
+        run: |
+          mode="${REQUESTED_MODE:-daily}"
+          python -m bdsi.jobs "$mode"
+      - name: Save observations and run results
+        if: ${{ !cancelled() && steps.update.outcome != 'skipped' }}
+        run: |
+          git add data/live
+          if ! git diff --cached --quiet; then
+            git -c user.name="BDSI Research" -c user.email="bdsi-research@users.noreply.github.com" commit -m "Update research records"
+            git push
+          fi

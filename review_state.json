@@ -1,0 +1,16 @@
+{
+  "SQURPHARMA": {
+    "fiscal_end": "2026-06-30",
+    "net_income": 16340369000.0,
+    "risk": 14,
+    "lists": [],
+    "warnings": []
+  },
+  "BEACONPHAR": {
+    "fiscal_end": "2025-06-30",
+    "net_income": 947000000.0,
+    "risk": 20,
+    "lists": [],
+    "warnings": []
+  }
+}

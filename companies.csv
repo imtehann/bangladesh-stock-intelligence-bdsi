@@ -1,0 +1,629 @@
+symbol,name,sector,market_category,market_cap_mn,market_cap_as_of,dse_profile_url,source_url,verified_on
+GP,Grameenphone Ltd.,Telecommunication,A,315295.06,2026-12-24,https://www.dse.com.bd/company/GP,https://www.dse.com.bd/companies,2026-12-25
+SQURPHARMA,Square Pharmaceuticals PLC.,Pharmaceuticals & Chemicals,A,189700.52,2026-12-24,https://www.dse.com.bd/company/SQURPHARMA,https://www.dse.com.bd/companies,2026-12-25
+ROBI,Robi Axiata PLC.,Telecommunication,A,160804.54,2026-12-24,https://www.dse.com.bd/company/ROBI,https://www.dse.com.bd/companies,2026-12-25
+BRACBANK,BRAC Bank PLC.,Bank,A,155003.56,2026-12-24,https://www.dse.com.bd/company/BRACBANK,https://www.dse.com.bd/companies,2026-12-25
+WALTONHIL,Walton Hi-Tech Industries PLC,Engineering,A,111869.01,2026-12-24,https://www.dse.com.bd/company/WALTONHIL,https://www.dse.com.bd/companies,2026-12-25
+BATBC,British American Tobacco Bangladesh Company Limited,Food & Allied,A,96012.0,2026-12-24,https://www.dse.com.bd/company/BATBC,https://www.dse.com.bd/companies,2026-12-25
+PUBALIBANK,Pubali Bank PLC.,Bank,A,84957.67,2026-12-24,https://www.dse.com.bd/company/PUBALIBANK,https://www.dse.com.bd/companies,2026-12-25
+MARICO,Marico Bangladesh Limited,Pharmaceuticals & Chemicals,A,80016.3,2026-12-24,https://www.dse.com.bd/company/MARICO,https://www.dse.com.bd/companies,2026-12-25
+BERGERPBL,Berger Paints Bangladesh Ltd.,Miscellaneous,A,74100.94,2026-12-24,https://www.dse.com.bd/company/BERGERPBL,https://www.dse.com.bd/companies,2026-12-25
+UPGDCL,United Power Generation & Distribution Company Ltd.,Fuel & Power,A,62027.39,2026-12-24,https://www.dse.com.bd/company/UPGDCL,https://www.dse.com.bd/companies,2026-12-25
+BXPHARMA,Beximco Pharmaceuticals PLC.,Pharmaceuticals & Chemicals,A,60983.52,2026-12-24,https://www.dse.com.bd/company/BXPHARMA,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0628,5Y BGTB 14/06/2028,Treasury Bond,A,60312.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0628,https://www.dse.com.bd/companies,2026-12-25
+TB5Y1029,05Y BGTB 09/10/2029,Treasury Bond,A,60126.51,2026-12-24,https://www.dse.com.bd/company/TB5Y1029,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0428,5Y BGTB 12/04/2028,Treasury Bond,A,59880.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0428,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0333,10Y BGTB 15/03/2033,Treasury Bond,A,59346.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0333,https://www.dse.com.bd/companies,2026-12-25
+LHB,LafargeHolcim Bangladesh PLC.,Cement,A,56791.16,2026-12-24,https://www.dse.com.bd/company/LHB,https://www.dse.com.bd/companies,2026-12-25
+TB5Y1130,05Y BGTB 30/11/2030,Treasury Bond,A,53145.0,2026-12-24,https://www.dse.com.bd/company/TB5Y1130,https://www.dse.com.bd/companies,2026-12-25
+DUTCHBANGL,Dutch-Bangla Bank PLC.,Bank,A,52071.36,2026-12-24,https://www.dse.com.bd/company/DUTCHBANGL,https://www.dse.com.bd/companies,2026-12-25
+CITYBANK,City Bank PLC.,Bank,A,51607.46,2026-12-24,https://www.dse.com.bd/company/CITYBANK,https://www.dse.com.bd/companies,2026-12-25
+RENATA,Renata PLC,Pharmaceuticals & Chemicals,A,50558.21,2026-12-24,https://www.dse.com.bd/company/RENATA,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0335,10Y BGTB 19/03/2035,Treasury Bond,A,47100.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0335,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0540,20Y BGTB 20/05/2040,Treasury Bond,A,45990.0,2026-12-24,https://www.dse.com.bd/company/TB20Y0540,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0527,02Y BGTB 07/05/2027,Treasury Bond,A,45571.5,2026-12-24,https://www.dse.com.bd/company/TB2Y0527,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0427,02Y BGTB 09/04/2027,Treasury Bond,A,45450.0,2026-12-24,https://www.dse.com.bd/company/TB2Y0427,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0530,10Y BGTB 07/05/2030,Treasury Bond,A,45198.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0530,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0327,02 Year BGTB 05/03/2027,Treasury Bond,A,45198.0,2026-12-24,https://www.dse.com.bd/company/TB2Y0327,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0227,02 Year BGTB 05/02/2027,Treasury Bond,A,45094.5,2026-12-24,https://www.dse.com.bd/company/TB2Y0227,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0127,02Y BGTB 08/01/2027,Treasury Bond,A,45054.0,2026-12-24,https://www.dse.com.bd/company/TB2Y0127,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0630,10Y BGTB 17/06/2030,Treasury Bond,A,44986.5,2026-12-24,https://www.dse.com.bd/company/TB10Y0630,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0527,05Y BGTB 18/05/2027,Treasury Bond,A,44888.01,2026-12-24,https://www.dse.com.bd/company/TB5Y0527,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0327,05Y BGTB 16/03/2027,Treasury Bond,A,44746.63,2026-12-24,https://www.dse.com.bd/company/TB5Y0327,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0640,20Y BGTB 24/06/2040,Treasury Bond,A,44680.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0640,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0535,15Y BGTB 13/05/2035,Treasury Bond,A,44161.8,2026-12-24,https://www.dse.com.bd/company/TB15Y0535,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0635,15Y BGTB 24/06/2035,Treasury Bond,A,43980.66,2026-12-24,https://www.dse.com.bd/company/TB15Y0635,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0630,05Y BGTB 18/06/2030,Treasury Bond,A,43839.85,2026-12-24,https://www.dse.com.bd/company/TB5Y0630,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0632,10Y BGTB 22/06/2032,Treasury Bond,A,43416.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0632,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0230,05Y BGTB 12/02/2030,Treasury Bond,A,42232.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0230,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0727,02Y BGTB 09/07/2027,Treasury Bond,A,42042.64,2026-12-24,https://www.dse.com.bd/company/TB2Y0727,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0132,10Y BGTB 19/01/2032,Treasury Bond,A,41746.5,2026-12-24,https://www.dse.com.bd/company/TB10Y0132,https://www.dse.com.bd/companies,2026-12-25
+PRIMEBANK,Prime Bank PLC.,Bank,A,41676.81,2026-12-24,https://www.dse.com.bd/company/PRIMEBANK,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0642,20Y BGTB 29/06/2042,Treasury Bond,A,41650.18,2026-12-24,https://www.dse.com.bd/company/TB20Y0642,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1031,10Y BGTB 19/10/2031,Treasury Bond,A,41368.5,2026-12-24,https://www.dse.com.bd/company/TB10Y1031,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0135,10Y BGTB 22/01/2035,Treasury Bond,A,41366.5,2026-12-24,https://www.dse.com.bd/company/TB10Y0135,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0532,10Y BGTB 25/05/2032,Treasury Bond,A,41335.9,2026-12-24,https://www.dse.com.bd/company/TB10Y0532,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1229,10Y BGTB 18/12/2029,Treasury Bond,A,40988.0,2026-12-24,https://www.dse.com.bd/company/TB10Y1229,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0933,15Y BGTB 26/09/2033,Treasury Bond,A,40977.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0933,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0130,10Y BGTB 22/01/2030,Treasury Bond,A,40844.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0130,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0535,10Y BGTB 21/05/2035,Treasury Bond,A,40764.5,2026-12-24,https://www.dse.com.bd/company/TB10Y0535,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0829,10Y BGTB 21/08/2029,Treasury Bond,A,40728.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0829,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0231,10Y BGTB 17/02/2031,Treasury Bond,A,40612.5,2026-12-24,https://www.dse.com.bd/company/TB10Y0231,https://www.dse.com.bd/companies,2026-12-25
+TB2Y1127,02Y BGTB 05/11/2027,Treasury Bond,A,40504.0,2026-12-24,https://www.dse.com.bd/company/TB2Y1127,https://www.dse.com.bd/companies,2026-12-25
+EBL,Eastern Bank PLC.,Bank,A,40434.72,2026-12-24,https://www.dse.com.bd/company/EBL,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1030,10Y BGTB 21/10/2030,Treasury Bond,A,40374.0,2026-12-24,https://www.dse.com.bd/company/TB10Y1030,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0531,10Y BGTB 19/05/2031,Treasury Bond,A,40041.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0531,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1135,20Y BGTB 25/11/2035,Treasury Bond,A,39124.75,2026-12-24,https://www.dse.com.bd/company/TB20Y1135,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0437,15Y BGTB 27/04/2037,Treasury Bond,A,39041.35,2026-12-24,https://www.dse.com.bd/company/TB15Y0437,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0730,10Y BGTB 22/07/2030,Treasury Bond,A,38968.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0730,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0430,05Y BGTB 16/04/2030,Treasury Bond,A,38811.5,2026-12-24,https://www.dse.com.bd/company/TB5Y0430,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1133,15Y BGTB 28/11/2033,Treasury Bond,A,38453.9,2026-12-24,https://www.dse.com.bd/company/TB15Y1133,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0928,5Y BGTB 13/09/2028,Treasury Bond,A,38372.03,2026-12-24,https://www.dse.com.bd/company/TB5Y0928,https://www.dse.com.bd/companies,2026-12-25
+ISLAMIBANK,Islami Bank Bangladesh PLC.,Bank,Z,37512.78,2026-12-24,https://www.dse.com.bd/company/ISLAMIBANK,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0639,20Y BGTB 26/06/2039,Treasury Bond,A,36795.65,2026-12-24,https://www.dse.com.bd/company/TB20Y0639,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0627,02Y BGTB 04/06/2027,Treasury Bond,A,35612.5,2026-12-24,https://www.dse.com.bd/company/TB2Y0627,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0736,15Y BGTB 28/07/2036,Treasury Bond,A,35473.5,2026-12-24,https://www.dse.com.bd/company/TB15Y0736,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0828,5Y BGTB 09/08/2028,Treasury Bond,A,35350.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0828,https://www.dse.com.bd/companies,2026-12-25
+BSRMSTEEL,BSRM Steels Limited,Engineering,A,35339.54,2026-12-24,https://www.dse.com.bd/company/BSRMSTEEL,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0731,10Y BGTB 25/07/2031,Treasury Bond,A,34840.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0731,https://www.dse.com.bd/companies,2026-12-25
+TB5Y1229,05Y BGTB 11/12/2029,Treasury Bond,A,33186.0,2026-12-24,https://www.dse.com.bd/company/TB5Y1229,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0727,5Y BGTB 13/07/2027,Treasury Bond,A,32868.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0727,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0641,20Y BGTB 30/06/2041,Treasury Bond,A,32564.4,2026-12-24,https://www.dse.com.bd/company/TB20Y0641,https://www.dse.com.bd/companies,2026-12-25
+UNILEVERCL,Unilever Consumer Care Limited,Food & Allied,A,32380.85,2026-12-24,https://www.dse.com.bd/company/UNILEVERCL,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0735,10Y BGTB 23/07/2035,Treasury Bond,A,32379.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0735,https://www.dse.com.bd/companies,2026-12-25
+POWERGRID,Power Grid Company of Bangladesh Ltd.,Fuel & Power,Z,31891.86,2026-12-24,https://www.dse.com.bd/company/POWERGRID,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0730,15Y BGTB 29/07/2030,Treasury Bond,A,31179.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0730,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0629,10Y BGTB 19/06/2029,Treasury Bond,A,29937.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0629,https://www.dse.com.bd/companies,2026-12-25
+BSRMLTD,Bangladesh Steel Re-Rolling Mills Limited,Engineering,A,29798.75,2026-12-24,https://www.dse.com.bd/company/BSRMLTD,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0930,15Y BGTB 23/09/2030,Treasury Bond,A,29607.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0930,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1128,10Y BGTB 22/11/2028,Treasury Bond,A,29358.0,2026-12-24,https://www.dse.com.bd/company/TB10Y1128,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0342,20Y BGTB 30/03/2042,Treasury Bond,A,28810.0,2026-12-24,https://www.dse.com.bd/company/TB20Y0342,https://www.dse.com.bd/companies,2026-12-25
+OLYMPIC,Olympic Industries PLC.,Food & Allied,A,28751.21,2026-12-24,https://www.dse.com.bd/company/OLYMPIC,https://www.dse.com.bd/companies,2026-12-25
+ICB,Investment Corporation Of Bangladesh,Financial Institutions,Z,28532.82,2026-12-24,https://www.dse.com.bd/company/ICB,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0634,10 Years BGTB 20/06/2034,Treasury Bond,A,28415.39,2026-12-24,https://www.dse.com.bd/company/TB10Y0634,https://www.dse.com.bd/companies,2026-12-25
+UTTARABANK,Uttara Bank PLC.,Bank,A,28259.08,2026-12-24,https://www.dse.com.bd/company/UTTARABANK,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0744,20Y BGTB 28/07/2044,Treasury Bond,A,27921.64,2026-12-24,https://www.dse.com.bd/company/TB20Y0744,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0735,20Y BGTB 29/07/2035,Treasury Bond,A,27903.2,2026-12-24,https://www.dse.com.bd/company/TB20Y0735,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1138,20Y BGTB 28/11/2038,Treasury Bond,A,27858.0,2026-12-24,https://www.dse.com.bd/company/TB20Y1138,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0628,10Y BGTB 20/06/2028,Treasury Bond,A,27669.6,2026-12-24,https://www.dse.com.bd/company/TB10Y0628,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1027,10Y BGTB 18/10/2027,Treasury Bond,A,27661.2,2026-12-24,https://www.dse.com.bd/company/TB10Y1027,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0431,15Y BGTB 27/04/2031,Treasury Bond,A,27402.75,2026-12-24,https://www.dse.com.bd/company/TB15Y0431,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1135,10Y BGTB 19/11/2035,Treasury Bond,A,27332.5,2026-12-24,https://www.dse.com.bd/company/TB10Y1135,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0436,20Y BGTB 27/04/2036,Treasury Bond,A,27251.7,2026-12-24,https://www.dse.com.bd/company/TB20Y0436,https://www.dse.com.bd/companies,2026-12-25
+MJLBD,MJL Bangladesh PLC.,Fuel & Power,A,27082.3,2026-12-24,https://www.dse.com.bd/company/MJLBD,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0429,10Y BGTB 17/04/2029,Treasury Bond,A,26308.63,2026-12-24,https://www.dse.com.bd/company/TB10Y0429,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0127,10Y BGTB 18/01/2027,Treasury Bond,A,25958.4,2026-12-24,https://www.dse.com.bd/company/TB10Y0127,https://www.dse.com.bd/companies,2026-12-25
+BANKASIA,Bank Asia PLC.,Bank,A,25742.93,2026-12-24,https://www.dse.com.bd/company/BANKASIA,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0429,05Y BGTB 15/04/2029,Treasury Bond,A,25731.01,2026-12-24,https://www.dse.com.bd/company/TB5Y0429,https://www.dse.com.bd/companies,2026-12-25
+BSCPLC,Bangladesh Submarine Cables PLC,Telecommunication,A,25474.69,2026-12-24,https://www.dse.com.bd/company/BSCPLC,https://www.dse.com.bd/companies,2026-12-25
+TB2Y0927,02Y BGTB 03/09/2027,Treasury Bond,A,25255.0,2026-12-24,https://www.dse.com.bd/company/TB2Y0927,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0833,10Y BGTB 16/08/2033,Treasury Bond,A,25107.69,2026-12-24,https://www.dse.com.bd/company/TB10Y0833,https://www.dse.com.bd/companies,2026-12-25
+TB10Y1232,10Y BGTB 21/12/2032,Treasury Bond,A,24450.0,2026-12-24,https://www.dse.com.bd/company/TB10Y1232,https://www.dse.com.bd/companies,2026-12-25
+JAMUNABANK,Jamuna Bank PLC.,Bank,A,24328.84,2026-12-24,https://www.dse.com.bd/company/JAMUNABANK,https://www.dse.com.bd/companies,2026-12-25
+BEXGSUKUK,Beximco Green Sukuk Al Istisna'a,Corporate Bond,A,23387.86,2026-12-24,https://www.dse.com.bd/company/BEXGSUKUK,https://www.dse.com.bd/companies,2026-12-25
+TITASGAS,Titas Gas Transmission and Distribution PLC.,Fuel & Power,B,21762.88,2026-12-24,https://www.dse.com.bd/company/TITASGAS,https://www.dse.com.bd/companies,2026-12-25
+MPETROLEUM,Meghna Petroleum PLC.,Fuel & Power,A,21599.94,2026-12-24,https://www.dse.com.bd/company/MPETROLEUM,https://www.dse.com.bd/companies,2026-12-25
+BEXIMCO,Bangladesh Export Import Company Ltd.,Miscellaneous,B,21342.09,2026-12-24,https://www.dse.com.bd/company/BEXIMCO,https://www.dse.com.bd/companies,2026-12-25
+BEACONPHAR,Beacon Pharmaceuticals PLC,Pharmaceuticals & Chemicals,A,21275.1,2026-12-24,https://www.dse.com.bd/company/BEACONPHAR,https://www.dse.com.bd/companies,2026-12-25
+KOHINOOR,Kohinoor Chemical Company (Bangladesh) PLC.,Pharmaceuticals & Chemicals,A,20868.6,2026-12-24,https://www.dse.com.bd/company/KOHINOOR,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0930,05Y BGTB 10/09/2030,Treasury Bond,A,20728.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0930,https://www.dse.com.bd/companies,2026-12-25
+MATINSPINN,Matin Spinning Mills PLC,Textile,A,20278.89,2026-12-24,https://www.dse.com.bd/company/MATINSPINN,https://www.dse.com.bd/companies,2026-12-25
+IDLC,IDLC Finance PLC.,Financial Institutions,A,20165.53,2026-12-24,https://www.dse.com.bd/company/IDLC,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0637,15Y BGTB 29/06/2037,Treasury Bond,A,19809.18,2026-12-24,https://www.dse.com.bd/company/TB15Y0637,https://www.dse.com.bd/companies,2026-12-25
+SHAHJABANK,Shahjalal Islami Bank PLC.,Bank,A,19699.54,2026-12-24,https://www.dse.com.bd/company/SHAHJABANK,https://www.dse.com.bd/companies,2026-12-25
+UCB,United Commercial Bank PLC,Bank,Z,19534.74,2026-12-24,https://www.dse.com.bd/company/UCB,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0932,10Y BGTB 21/09/2032,Treasury Bond,A,19238.0,2026-12-24,https://www.dse.com.bd/company/TB10Y0932,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0340,15Y BGTB 27/03/2040,Treasury Bond,A,18817.5,2026-12-24,https://www.dse.com.bd/company/TB15Y0340,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0545,20Y BGTB 28/05/2045,Treasury Bond,A,18766.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0545,https://www.dse.com.bd/companies,2026-12-25
+SUMITPOWER,Summit Power Limited,Fuel & Power,A,18581.06,2026-12-24,https://www.dse.com.bd/company/SUMITPOWER,https://www.dse.com.bd/companies,2026-12-25
+NCCBANK,National Credit and Commerce Bank PLC.,Bank,A,18246.47,2026-12-24,https://www.dse.com.bd/company/NCCBANK,https://www.dse.com.bd/companies,2026-12-25
+PADMAOIL,Padma Oil PLC.,Fuel & Power,A,17780.13,2026-12-24,https://www.dse.com.bd/company/PADMAOIL,https://www.dse.com.bd/companies,2026-12-25
+BESTHLDNG,Best Holdings PLC.,Travel & Leisure,Z,17689.15,2026-12-24,https://www.dse.com.bd/company/BESTHLDNG,https://www.dse.com.bd/companies,2026-12-25
+JAMUNAOIL,Jamuna Oil PLC.,Fuel & Power,A,17568.55,2026-12-24,https://www.dse.com.bd/company/JAMUNAOIL,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0234,10Y BGTB 22/02/2034,Treasury Bond,A,17415.04,2026-12-24,https://www.dse.com.bd/company/TB10Y0234,https://www.dse.com.bd/companies,2026-12-25
+ALARABANK,Al-Arafah Islami Bank PLC.,Bank,Z,17045.04,2026-12-24,https://www.dse.com.bd/company/ALARABANK,https://www.dse.com.bd/companies,2026-12-25
+MALEKSPIN,Malek Spinning Mills PLC.,Textile,A,17036.8,2026-12-24,https://www.dse.com.bd/company/MALEKSPIN,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0128,5Y BGTB 11/01/2028,Treasury Bond,A,16966.0,2026-12-24,https://www.dse.com.bd/company/TB5Y0128,https://www.dse.com.bd/companies,2026-12-25
+SOUTHEASTB,Southeast Bank PLC,Bank,A,16742.87,2026-12-24,https://www.dse.com.bd/company/SOUTHEASTB,https://www.dse.com.bd/companies,2026-12-25
+ACMELAB,The ACME Laboratories Limited,Pharmaceuticals & Chemicals,A,16399.13,2026-12-24,https://www.dse.com.bd/company/ACMELAB,https://www.dse.com.bd/companies,2026-12-25
+BSC,Bangladesh Shipping Corporation,Miscellaneous,A,16153.46,2026-12-24,https://www.dse.com.bd/company/BSC,https://www.dse.com.bd/companies,2026-12-25
+TB10Y0434,10Y BGTB 17/04/2034,Treasury Bond,A,16046.51,2026-12-24,https://www.dse.com.bd/company/TB10Y0434,https://www.dse.com.bd/companies,2026-12-25
+TB5Y1228,5Y BGTB 13/12/2028,Treasury Bond,A,16013.84,2026-12-24,https://www.dse.com.bd/company/TB5Y1228,https://www.dse.com.bd/companies,2026-12-25
+ACI,Advanced Chemical Industries PLC,Pharmaceuticals & Chemicals,A,15235.31,2026-12-24,https://www.dse.com.bd/company/ACI,https://www.dse.com.bd/companies,2026-12-25
+ENVOYTEX,Envoy Textiles Limited,Textile,A,14961.94,2026-12-24,https://www.dse.com.bd/company/ENVOYTEX,https://www.dse.com.bd/companies,2026-12-25
+ASIATICLAB,Asiatic Laboratories Limited,Pharmaceuticals & Chemicals,A,14907.52,2026-12-24,https://www.dse.com.bd/company/ASIATICLAB,https://www.dse.com.bd/companies,2026-12-25
+RECKITTBEN,Reckitt Benckiser (Bangladesh) PLC,Pharmaceuticals & Chemicals,A,14836.03,2026-12-24,https://www.dse.com.bd/company/RECKITTBEN,https://www.dse.com.bd/companies,2026-12-25
+MTB,Mutual Trust Bank PLC,Bank,A,14292.2,2026-12-24,https://www.dse.com.bd/company/MTB,https://www.dse.com.bd/companies,2026-12-25
+RUPALIBANK,Rupali Bank PLC.,Bank,Z,14213.06,2026-12-24,https://www.dse.com.bd/company/RUPALIBANK,https://www.dse.com.bd/companies,2026-12-25
+TRUSTBANK,Trust Bank PLC.,Bank,A,13986.7,2026-12-24,https://www.dse.com.bd/company/TRUSTBANK,https://www.dse.com.bd/companies,2026-12-25
+SAPORTL,Summit Alliance Port Limited,Services & Real Estate,A,13619.86,2026-12-24,https://www.dse.com.bd/company/SAPORTL,https://www.dse.com.bd/companies,2026-12-25
+PTL,Paramount Textile PLC.,Textile,A,13218.83,2026-12-24,https://www.dse.com.bd/company/PTL,https://www.dse.com.bd/companies,2026-12-25
+TB5Y0529,05Y BGTB 15/05/2029,Treasury Bond,A,12968.35,2026-12-24,https://www.dse.com.bd/company/TB5Y0529,https://www.dse.com.bd/companies,2026-12-25
+BATASHOE,Bata Shoe Company (Bangladesh) Limited,Tannery Industries,A,12363.98,2026-12-24,https://www.dse.com.bd/company/BATASHOE,https://www.dse.com.bd/companies,2026-12-25
+DHAKABANK,Dhaka Bank PLC.,Bank,A,12049.03,2026-12-24,https://www.dse.com.bd/company/DHAKABANK,https://www.dse.com.bd/companies,2026-12-25
+MIDLANDBNK,Midland Bank PLC.,Bank,B,12011.67,2026-12-24,https://www.dse.com.bd/company/MIDLANDBNK,https://www.dse.com.bd/companies,2026-12-25
+IPDC,IPDC Finance PLC.,Financial Institutions,A,11813.58,2026-12-24,https://www.dse.com.bd/company/IPDC,https://www.dse.com.bd/companies,2026-12-25
+SQUARETEXT,Square Textiles PLC.,Textile,A,11420.89,2026-12-24,https://www.dse.com.bd/company/SQUARETEXT,https://www.dse.com.bd/companies,2026-12-25
+RAKCERAMIC,RAK Ceramics (Bangladesh) Limited,Ceramics Sector,A,11341.17,2026-12-24,https://www.dse.com.bd/company/RAKCERAMIC,https://www.dse.com.bd/companies,2026-12-25
+UNIQUEHRL,Unique Hotel & Resorts PLC,Travel & Leisure,A,11157.76,2026-12-24,https://www.dse.com.bd/company/UNIQUEHRL,https://www.dse.com.bd/companies,2026-12-25
+NATLIFEINS,National Life Insurance PLC,Insurance,A,11156.06,2026-12-24,https://www.dse.com.bd/company/NATLIFEINS,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0845,20Y BGTB 27/08/2045,Treasury Bond,A,11003.0,2026-12-24,https://www.dse.com.bd/company/TB20Y0845,https://www.dse.com.bd/companies,2026-12-25
+HEIDELBCEM,Heidelberg Materials Bangladesh PLC.,Cement,A,10882.59,2026-12-24,https://www.dse.com.bd/company/HEIDELBCEM,https://www.dse.com.bd/companies,2026-12-25
+SPCL,Shahjibazar Power Co. Ltd.,Fuel & Power,A,10843.3,2026-12-24,https://www.dse.com.bd/company/SPCL,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0840,15Y BGTB 27/08/2040,Treasury Bond,A,10788.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0840,https://www.dse.com.bd/companies,2026-12-25
+NBL,National Bank PLC.,Bank,Z,10303.17,2026-12-24,https://www.dse.com.bd/company/NBL,https://www.dse.com.bd/companies,2026-12-25
+RELIANCINS,Reliance Insurance PLC.,Insurance,A,10105.98,2026-12-24,https://www.dse.com.bd/company/RELIANCINS,https://www.dse.com.bd/companies,2026-12-25
+CITYGENINS,City Insurance PLC.,Insurance,A,9986.34,2026-12-24,https://www.dse.com.bd/company/CITYGENINS,https://www.dse.com.bd/companies,2026-12-25
+TB5Y1127,5Y BGTB 16/11/2027,Treasury Bond,A,9942.0,2026-12-24,https://www.dse.com.bd/company/TB5Y1127,https://www.dse.com.bd/companies,2026-12-25
+DOMINAGE,Dominage Steel Building Systems Limited,Engineering,B,9859.86,2026-12-24,https://www.dse.com.bd/company/DOMINAGE,https://www.dse.com.bd/companies,2026-12-25
+DESCO,Dhaka Electricity Supply PLC,Fuel & Power,Z,9819.97,2026-12-24,https://www.dse.com.bd/company/DESCO,https://www.dse.com.bd/companies,2026-12-25
+IBNSINA,The IBN SINA Pharmaceutical Industry PLC,Pharmaceuticals & Chemicals,A,9685.52,2026-12-24,https://www.dse.com.bd/company/IBNSINA,https://www.dse.com.bd/companies,2026-12-25
+LINDEBD,Linde Bangladesh Limited,Fuel & Power,A,9515.99,2026-12-24,https://www.dse.com.bd/company/LINDEBD,https://www.dse.com.bd/companies,2026-12-25
+CROWNCEMNT,Crown Cement PLC.,Cement,A,9281.25,2026-12-24,https://www.dse.com.bd/company/CROWNCEMNT,https://www.dse.com.bd/companies,2026-12-25
+IFIC,IFIC Bank PLC,Bank,Z,9226.02,2026-12-24,https://www.dse.com.bd/company/IFIC,https://www.dse.com.bd/companies,2026-12-25
+DELTALIFE,Delta Life Insurance Company Ltd.,Insurance,A,9157.5,2026-12-24,https://www.dse.com.bd/company/DELTALIFE,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0339,15Y BGTB 27/03/2039,Treasury Bond,A,9009.91,2026-12-24,https://www.dse.com.bd/company/TB15Y0339,https://www.dse.com.bd/companies,2026-12-25
+DAFODILCOM,Daffodil Computers PLC.,IT Sector,B,8969.23,2026-12-24,https://www.dse.com.bd/company/DAFODILCOM,https://www.dse.com.bd/companies,2026-12-25
+TB5Y1128,5Y BGTB 15/11/2028,Treasury Bond,A,8500.7,2026-12-24,https://www.dse.com.bd/company/TB5Y1128,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0143,20Y BGTB 25/01/2043,Treasury Bond,A,8298.55,2026-12-24,https://www.dse.com.bd/company/TB20Y0143,https://www.dse.com.bd/companies,2026-12-25
+ONEBANKPLC,One Bank PLC,Bank,Z,8206.83,2026-12-24,https://www.dse.com.bd/company/ONEBANKPLC,https://www.dse.com.bd/companies,2026-12-25
+DBH,DBH Finance PLC.,Financial Institutions,A,8114.72,2026-12-24,https://www.dse.com.bd/company/DBH,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1134,20Y BGTB 26/11/2034,Treasury Bond,A,7948.52,2026-12-24,https://www.dse.com.bd/company/TB20Y1134,https://www.dse.com.bd/companies,2026-12-25
+GPHISPAT,GPH Ispat Ltd.,Engineering,B,7887.3,2026-12-24,https://www.dse.com.bd/company/GPHISPAT,https://www.dse.com.bd/companies,2026-12-25
+GQBALLPEN,GQ Ball Pen Industries Ltd.,Miscellaneous,A,7791.55,2026-12-24,https://www.dse.com.bd/company/GQBALLPEN,https://www.dse.com.bd/companies,2026-12-25
+BNIPLC,Bangladesh National Insurance PLC,Insurance,A,7495.95,2026-12-24,https://www.dse.com.bd/company/BNIPLC,https://www.dse.com.bd/companies,2026-12-25
+MERCANBANK,Mercantile Bank PLC.,Bank,Z,7414.06,2026-12-24,https://www.dse.com.bd/company/MERCANBANK,https://www.dse.com.bd/companies,2026-12-25
+SIPLC,Sena Insurance PLC,Insurance,A,7368.0,2026-12-24,https://www.dse.com.bd/company/SIPLC,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1129,15Y BGTB 26/11/2029,Treasury Bond,A,7347.4,2026-12-24,https://www.dse.com.bd/company/TB15Y1129,https://www.dse.com.bd/companies,2026-12-25
+LANKABAFIN,LankaBangla Finance PLC.,Financial Institutions,Z,7328.21,2026-12-24,https://www.dse.com.bd/company/LANKABAFIN,https://www.dse.com.bd/companies,2026-12-25
+NRBCBANK,NRBC Bank PLC.,Bank,Z,7209.25,2026-12-24,https://www.dse.com.bd/company/NRBCBANK,https://www.dse.com.bd/companies,2026-12-25
+FINEFOODS,Fine Foods Limited,Food & Allied,A,7172.81,2026-12-24,https://www.dse.com.bd/company/FINEFOODS,https://www.dse.com.bd/companies,2026-12-25
+EHL,Eastern Housing Limited,Services & Real Estate,A,7168.91,2026-12-24,https://www.dse.com.bd/company/EHL,https://www.dse.com.bd/companies,2026-12-25
+ITC,IT Consultants PLC.,IT Sector,A,7098.32,2026-12-24,https://www.dse.com.bd/company/ITC,https://www.dse.com.bd/companies,2026-12-25
+PREMIERBAN,The Premier Bank PLC.,Bank,Z,7030.56,2026-12-24,https://www.dse.com.bd/company/PREMIERBAN,https://www.dse.com.bd/companies,2026-12-25
+DOREENPWR,Doreen Power Generations and Systems Limited,Fuel & Power,A,7009.3,2026-12-24,https://www.dse.com.bd/company/DOREENPWR,https://www.dse.com.bd/companies,2026-12-25
+NAVANAPHAR,Navana Pharmaceuticals PLC,Pharmaceuticals & Chemicals,A,6740.15,2026-12-24,https://www.dse.com.bd/company/NAVANAPHAR,https://www.dse.com.bd/companies,2026-12-25
+PIONEERINS,Pioneer Insurance PLC,Insurance,A,6561.99,2026-12-24,https://www.dse.com.bd/company/PIONEERINS,https://www.dse.com.bd/companies,2026-12-25
+ACIFORMULA,ACI Formulations PLC,Pharmaceuticals & Chemicals,A,6303.15,2026-12-24,https://www.dse.com.bd/company/ACIFORMULA,https://www.dse.com.bd/companies,2026-12-25
+SONALIPAPR,Sonali Paper & Board Mills Ltd.,Paper & Printing,A,6299.12,2026-12-24,https://www.dse.com.bd/company/SONALIPAPR,https://www.dse.com.bd/companies,2026-12-25
+GREENDELT,Green Delta Insurance PLC.,Insurance,A,6271.78,2026-12-24,https://www.dse.com.bd/company/GREENDELT,https://www.dse.com.bd/companies,2026-12-25
+IFADAUTOS,IFAD Autos PLC.,Engineering,B,6169.84,2026-12-24,https://www.dse.com.bd/company/IFADAUTOS,https://www.dse.com.bd/companies,2026-12-25
+RUNNERAUTO,Runner Automobiles PLC,Engineering,A,6097.09,2026-12-24,https://www.dse.com.bd/company/RUNNERAUTO,https://www.dse.com.bd/companies,2026-12-25
+SINGERBD,Singer Bangladesh Limited,Engineering,Z,6022.05,2026-12-24,https://www.dse.com.bd/company/SINGERBD,https://www.dse.com.bd/companies,2026-12-25
+PRAGATIINS,Pragati Insurance PLC.,Insurance,A,5896.18,2026-12-24,https://www.dse.com.bd/company/PRAGATIINS,https://www.dse.com.bd/companies,2026-12-25
+ORIONPHARM,Orion Pharma Ltd.,Pharmaceuticals & Chemicals,Z,5522.4,2026-12-24,https://www.dse.com.bd/company/ORIONPHARM,https://www.dse.com.bd/companies,2026-12-25
+CONFIDCEM,Confidence Cement PLC.,Cement,A,5390.86,2026-12-24,https://www.dse.com.bd/company/CONFIDCEM,https://www.dse.com.bd/companies,2026-12-25
+ABBLPBOND,AB Bank Perpetual Bond,Corporate Bond,A,5368.28,2026-12-24,https://www.dse.com.bd/company/ABBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0627,15Y BGTB 20/06/2027,Treasury Bond,A,5080.5,2026-12-24,https://www.dse.com.bd/company/TB15Y0627,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0527,15Y BGTB 23/05/2027,Treasury Bond,A,5069.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0527,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0427,15Y BGTB 18/04/2027,Treasury Bond,A,5048.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0427,https://www.dse.com.bd/companies,2026-12-25
+SBACBANK,SBAC Bank PLC.,Bank,Z,4945.15,2026-12-24,https://www.dse.com.bd/company/SBACBANK,https://www.dse.com.bd/companies,2026-12-25
+JHRML,JMI Hospital Requisite Manufacturing Limited,Pharmaceuticals & Chemicals,B,4936.59,2026-12-24,https://www.dse.com.bd/company/JHRML,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1242,20Y BGTB 28/12/2042,Treasury Bond,A,4911.5,2026-12-24,https://www.dse.com.bd/company/TB20Y1242,https://www.dse.com.bd/companies,2026-12-25
+TECHNODRUG,Techno Drugs Ltd.,Pharmaceuticals & Chemicals,A,4831.13,2026-12-24,https://www.dse.com.bd/company/TECHNODRUG,https://www.dse.com.bd/companies,2026-12-25
+HWAWELLTEX,Hwa Well Textiles (BD) PLC.,Textile,A,4821.6,2026-12-24,https://www.dse.com.bd/company/HWAWELLTEX,https://www.dse.com.bd/companies,2026-12-25
+PRAGATILIF,Pragati Life Insurance PLC.,Insurance,A,4818.66,2026-12-24,https://www.dse.com.bd/company/PRAGATILIF,https://www.dse.com.bd/companies,2026-12-25
+SAIHAMTEX,Saiham Textile Mills PLC.,Textile,B,4727.36,2026-12-24,https://www.dse.com.bd/company/SAIHAMTEX,https://www.dse.com.bd/companies,2026-12-25
+STANDBANKL,Standard Islami Bank PLC.,Bank,Z,4574.95,2026-12-24,https://www.dse.com.bd/company/STANDBANKL,https://www.dse.com.bd/companies,2026-12-25
+SPCERAMICS,Shinepukur Ceramics PLC.,Ceramics Sector,B,4541.25,2026-12-24,https://www.dse.com.bd/company/SPCERAMICS,https://www.dse.com.bd/companies,2026-12-25
+SHARPIND,Sharp Industries PLC,Textile,Z,4521.44,2026-12-24,https://www.dse.com.bd/company/SHARPIND,https://www.dse.com.bd/companies,2026-12-25
+LOVELLO,Taufika Foods and Lovello Ice-cream PLC,Food & Allied,A,4506.23,2026-12-24,https://www.dse.com.bd/company/LOVELLO,https://www.dse.com.bd/companies,2026-12-25
+ORIONINFU,Orion Infusion Ltd.,Pharmaceuticals & Chemicals,B,4493.4,2026-12-24,https://www.dse.com.bd/company/ORIONINFU,https://www.dse.com.bd/companies,2026-12-25
+KEYACOSMET,Keya Cosmetics Ltd.,Pharmaceuticals & Chemicals,Z,4409.27,2026-12-24,https://www.dse.com.bd/company/KEYACOSMET,https://www.dse.com.bd/companies,2026-12-25
+SONARGAON,Sonargaon Textiles Ltd.,Textile,B,4398.82,2026-12-24,https://www.dse.com.bd/company/SONARGAON,https://www.dse.com.bd/companies,2026-12-25
+EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC.,Bank,A,4342.67,2026-12-24,https://www.dse.com.bd/company/EXIMBANK,https://www.dse.com.bd/companies,2026-12-25
+JMISMDL,JMI Syringes & Medical Devices Ltd.,Pharmaceuticals & Chemicals,A,4325.06,2026-12-24,https://www.dse.com.bd/company/JMISMDL,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0629,15Y BGTB 25/06/2029,Treasury Bond,A,4304.4,2026-12-24,https://www.dse.com.bd/company/TB15Y0629,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0529,15Y BGTB 28/05/2029,Treasury Bond,A,4293.6,2026-12-24,https://www.dse.com.bd/company/TB15Y0529,https://www.dse.com.bd/companies,2026-12-25
+NTC,National Tea Company Ltd.,Food & Allied,Z,4286.98,2026-12-24,https://www.dse.com.bd/company/NTC,https://www.dse.com.bd/companies,2026-12-25
+FEKDIL,Far East Knitting & Dyeing Industries PLC.,Textile,B,4199.89,2026-12-24,https://www.dse.com.bd/company/FEKDIL,https://www.dse.com.bd/companies,2026-12-25
+CBLPBOND,City Bank Perpetual Bond,Corporate Bond,A,4150.0,2026-12-24,https://www.dse.com.bd/company/CBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+NRBBANK,NRB Bank PLC.,Bank,Z,4143.52,2026-12-24,https://www.dse.com.bd/company/NRBBANK,https://www.dse.com.bd/companies,2026-12-25
+CVOPRL,CVO Petrochemical Refinery PLC.,Fuel & Power,A,4071.15,2026-12-24,https://www.dse.com.bd/company/CVOPRL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0534,20Y BGTB 28/05/2034,Treasury Bond,A,4056.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0534,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0634,20Y BGTB 25/06/2034,Treasury Bond,A,4051.6,2026-12-24,https://www.dse.com.bd/company/TB20Y0634,https://www.dse.com.bd/companies,2026-12-25
+BPML,Bashundhara Paper Mills Limited,Paper & Printing,Z,4031.96,2026-12-24,https://www.dse.com.bd/company/BPML,https://www.dse.com.bd/companies,2026-12-25
+SHASHADNIM,Shasha Denims PLC.,Textile,B,4019.52,2026-12-24,https://www.dse.com.bd/company/SHASHADNIM,https://www.dse.com.bd/companies,2026-12-25
+MTBPBOND,Mutual Trust Bank Perpetual Bond,Corporate Bond,A,4000.0,2026-12-24,https://www.dse.com.bd/company/MTBPBOND,https://www.dse.com.bd/companies,2026-12-25
+ADNTEL,ADN Telecom Limited,IT Sector,A,3995.47,2026-12-24,https://www.dse.com.bd/company/ADNTEL,https://www.dse.com.bd/companies,2026-12-25
+KPCL,Khulna Power Company Limited,Fuel & Power,Z,3974.13,2026-12-24,https://www.dse.com.bd/company/KPCL,https://www.dse.com.bd/companies,2026-12-25
+MONOSPOOL,Monospool Bangladesh PLC,Paper & Printing,A,3929.93,2026-12-24,https://www.dse.com.bd/company/MONOSPOOL,https://www.dse.com.bd/companies,2026-12-25
+GENEXIL,Genex Infosys PLC,IT Sector,B,3926.67,2026-12-24,https://www.dse.com.bd/company/GENEXIL,https://www.dse.com.bd/companies,2026-12-25
+APEXSPINN,Apex Spinning & Knitting Mills Limited,Textile,A,3920.28,2026-12-24,https://www.dse.com.bd/company/APEXSPINN,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0632,20Y BGTB 27/06/2032,Treasury Bond,A,3875.81,2026-12-24,https://www.dse.com.bd/company/TB20Y0632,https://www.dse.com.bd/companies,2026-12-25
+BPPL,Baraka Patenga Power Limited,Fuel & Power,B,3840.5,2026-12-24,https://www.dse.com.bd/company/BPPL,https://www.dse.com.bd/companies,2026-12-25
+BBSCABLES,BBS Cables PLC.,Engineering,B,3789.6,2026-12-24,https://www.dse.com.bd/company/BBSCABLES,https://www.dse.com.bd/companies,2026-12-25
+SEAPEARL,Sea Pearl Beach Resort & Spa Limited,Travel & Leisure,B,3779.48,2026-12-24,https://www.dse.com.bd/company/SEAPEARL,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0429,15Y BGTB 23/04/2029,Treasury Bond,A,3747.8,2026-12-24,https://www.dse.com.bd/company/TB15Y0429,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0329,15Y BGTB 27/03/2029,Treasury Bond,A,3745.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0329,https://www.dse.com.bd/companies,2026-12-25
+APEXFOOT,Apex Footwear Limited,Tannery Industries,A,3744.99,2026-12-24,https://www.dse.com.bd/company/APEXFOOT,https://www.dse.com.bd/companies,2026-12-25
+PREMIERCEM,Premier Cement Mills PLC,Cement,A,3711.84,2026-12-24,https://www.dse.com.bd/company/PREMIERCEM,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0532,20Y BGTB 30/05/2032,Treasury Bond,A,3687.78,2026-12-24,https://www.dse.com.bd/company/TB20Y0532,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0432,20Y BGTB 25/04/2032,Treasury Bond,A,3677.7,2026-12-24,https://www.dse.com.bd/company/TB20Y0432,https://www.dse.com.bd/companies,2026-12-25
+SONALILIFE,Sonali Life Insurance PLC,Insurance,A,3648.0,2026-12-24,https://www.dse.com.bd/company/SONALILIFE,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0927,15Y BGTB 19/09/2027,Treasury Bond,A,3579.8,2026-12-24,https://www.dse.com.bd/company/TB15Y0927,https://www.dse.com.bd/companies,2026-12-25
+AMANFEED,Aman Feed PLC.,Miscellaneous,A,3575.49,2026-12-24,https://www.dse.com.bd/company/AMANFEED,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0727,15Y BGTB 18/07/2027,Treasury Bond,A,3560.9,2026-12-24,https://www.dse.com.bd/company/TB15Y0727,https://www.dse.com.bd/companies,2026-12-25
+TAMIJTEX,Tamijuddin Textile Mills PLC,Textile,A,3532.01,2026-12-24,https://www.dse.com.bd/company/TAMIJTEX,https://www.dse.com.bd/companies,2026-12-25
+ABBANK,AB Bank PLC.,Bank,Z,3493.21,2026-12-24,https://www.dse.com.bd/company/ABBANK,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0334,20Y BGTB 27/03/2034,Treasury Bond,A,3484.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0334,https://www.dse.com.bd/companies,2026-12-25
+SAIHAMCOT,Saiham Cotton Mills PLC.,Textile,B,3481.34,2026-12-24,https://www.dse.com.bd/company/SAIHAMCOT,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0434,20Y BGTB 23/04/2034,Treasury Bond,A,3481.2,2026-12-24,https://www.dse.com.bd/company/TB20Y0434,https://www.dse.com.bd/companies,2026-12-25
+KDSALTD,KDS Accessories Limited,Engineering,A,3453.06,2026-12-24,https://www.dse.com.bd/company/KDSALTD,https://www.dse.com.bd/companies,2026-12-25
+NHFIL,National Housing Finance PLC,Financial Institutions,A,3450.08,2026-12-24,https://www.dse.com.bd/company/NHFIL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0932,20Y BGTB 26/09/2032,Treasury Bond,A,3424.8,2026-12-24,https://www.dse.com.bd/company/TB20Y0932,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0832,20Y BGTB 29/08/2032,Treasury Bond,A,3420.6,2026-12-24,https://www.dse.com.bd/company/TB20Y0832,https://www.dse.com.bd/companies,2026-12-25
+SIBL,Social Islami Bank PLC.,Bank,A,3420.47,2026-12-24,https://www.dse.com.bd/company/SIBL,https://www.dse.com.bd/companies,2026-12-25
+EASTRNLUB,Eastern Lubricants Blenders PLC.,Fuel & Power,A,3417.82,2026-12-24,https://www.dse.com.bd/company/EASTRNLUB,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0732,20Y BGTB 25/07/2032,Treasury Bond,A,3412.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0732,https://www.dse.com.bd/companies,2026-12-25
+CENTRALINS,Central Insurance PLC.,Insurance,A,3300.29,2026-12-24,https://www.dse.com.bd/company/CENTRALINS,https://www.dse.com.bd/companies,2026-12-25
+INDEXAGRO,Index Agro Industries Limited,Miscellaneous,A,3269.72,2026-12-24,https://www.dse.com.bd/company/INDEXAGRO,https://www.dse.com.bd/companies,2026-12-25
+ANWARGALV,Anwar Galvanizing Ltd.,Engineering,A,3245.11,2026-12-24,https://www.dse.com.bd/company/ANWARGALV,https://www.dse.com.bd/companies,2026-12-25
+ARGONDENIM,Argon Denims Limited,Textile,A,3124.99,2026-12-24,https://www.dse.com.bd/company/ARGONDENIM,https://www.dse.com.bd/companies,2026-12-25
+CRYSTALINS,Crystal Insurance Company Limited,Insurance,A,3119.6,2026-12-24,https://www.dse.com.bd/company/CRYSTALINS,https://www.dse.com.bd/companies,2026-12-25
+WATACHEM,Wata Chemicals Limited,Pharmaceuticals & Chemicals,A,3112.75,2026-12-24,https://www.dse.com.bd/company/WATACHEM,https://www.dse.com.bd/companies,2026-12-25
+UNITEDFIN,United Finance PLC.,Financial Institutions,A,3106.1,2026-12-24,https://www.dse.com.bd/company/UNITEDFIN,https://www.dse.com.bd/companies,2026-12-25
+POPULARLIF,Popular Life Insurance Co. Ltd.,Insurance,A,3099.97,2026-12-24,https://www.dse.com.bd/company/POPULARLIF,https://www.dse.com.bd/companies,2026-12-25
+EPGL,Energypac Power Generation PLC.,Fuel & Power,B,3080.64,2026-12-24,https://www.dse.com.bd/company/EPGL,https://www.dse.com.bd/companies,2026-12-25
+MIRAKHTER,Mir Akhter Hossain Limited,Engineering,A,3019.29,2026-12-24,https://www.dse.com.bd/company/MIRAKHTER,https://www.dse.com.bd/companies,2026-12-25
+QUASEMIND,Quasem Industries Ltd.,Engineering,A,2999.97,2026-12-24,https://www.dse.com.bd/company/QUASEMIND,https://www.dse.com.bd/companies,2026-12-25
+ACMEPL,ACME Pesticides Limited,Pharmaceuticals & Chemicals,B,2997.0,2026-12-24,https://www.dse.com.bd/company/ACMEPL,https://www.dse.com.bd/companies,2026-12-25
+ESQUIRENIT,Esquire Knit Composite PLC,Textile,A,2994.69,2026-12-24,https://www.dse.com.bd/company/ESQUIRENIT,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1034,20Y BGTB 29/10/2034,Treasury Bond,A,2913.25,2026-12-24,https://www.dse.com.bd/company/TB20Y1034,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0934,20Y BGTB 24/09/2034,Treasury Bond,A,2902.0,2026-12-24,https://www.dse.com.bd/company/TB20Y0934,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0734,20Y BGTB 23/07/2034,Treasury Bond,A,2899.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0734,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0834,20Y BGTB 27/08/2034,Treasury Bond,A,2881.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0834,https://www.dse.com.bd/companies,2026-12-25
+ASIAINS,Asia Insurance PLC.,Insurance,A,2875.97,2026-12-24,https://www.dse.com.bd/company/ASIAINS,https://www.dse.com.bd/companies,2026-12-25
+AFTABAUTO,Aftab Automobiles Limited,Engineering,Z,2849.71,2026-12-24,https://www.dse.com.bd/company/AFTABAUTO,https://www.dse.com.bd/companies,2026-12-25
+MLDYEING,M.L. Dyeing Limited,Textile,B,2835.7,2026-12-24,https://www.dse.com.bd/company/MLDYEING,https://www.dse.com.bd/companies,2026-12-25
+PEOPLESINS,Peoples Insurance PLC.,Insurance,A,2832.06,2026-12-24,https://www.dse.com.bd/company/PEOPLESINS,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0332,20Y BGTB 28/03/2032,Treasury Bond,A,2821.25,2026-12-24,https://www.dse.com.bd/company/TB20Y0332,https://www.dse.com.bd/companies,2026-12-25
+KBPPWBIL,Khan Brothers PP Woven Bag Industries Limited,Miscellaneous,A,2814.89,2026-12-24,https://www.dse.com.bd/company/KBPPWBIL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0232,20Y BGTB 29/02/2032,Treasury Bond,A,2814.75,2026-12-24,https://www.dse.com.bd/company/TB20Y0232,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0132,20Y BGTB 25/01/2032,Treasury Bond,A,2806.0,2026-12-24,https://www.dse.com.bd/company/TB20Y0132,https://www.dse.com.bd/companies,2026-12-25
+ECABLES,Eastern Cables Ltd.,Engineering,Z,2777.28,2026-12-24,https://www.dse.com.bd/company/ECABLES,https://www.dse.com.bd/companies,2026-12-25
+LEGACYFOOT,Legacy Footwear Ltd.,Tannery Industries,B,2774.35,2026-12-24,https://www.dse.com.bd/company/LEGACYFOOT,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0327,15Y BGTB 21/03/2027,Treasury Bond,A,2768.43,2026-12-24,https://www.dse.com.bd/company/TB15Y0327,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0227,15Y BGTB 22/02/2027,Treasury Bond,A,2761.28,2026-12-24,https://www.dse.com.bd/company/TB15Y0227,https://www.dse.com.bd/companies,2026-12-25
+KAY&QUE,Kay & Que (Bangladesh) Ltd.,Engineering,B,2755.96,2026-12-24,https://www.dse.com.bd/company/KAY&QUE,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0127,15Y BGTB 18/01/2027,Treasury Bond,A,2754.13,2026-12-24,https://www.dse.com.bd/company/TB15Y0127,https://www.dse.com.bd/companies,2026-12-25
+BENGALWTL,Bengal Windsor Thermoplastics PLC.,Engineering,B,2753.43,2026-12-24,https://www.dse.com.bd/company/BENGALWTL,https://www.dse.com.bd/companies,2026-12-25
+FARCHEM,Far Chemical & Textile Ind. PLC,Pharmaceuticals & Chemicals,B,2694.51,2026-12-24,https://www.dse.com.bd/company/FARCHEM,https://www.dse.com.bd/companies,2026-12-25
+EASTERNINS,Eastern Insurance PLC.,Insurance,A,2694.38,2026-12-24,https://www.dse.com.bd/company/EASTERNINS,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0729,15Y BGTB 23/07/2029,Treasury Bond,A,2690.75,2026-12-24,https://www.dse.com.bd/company/TB15Y0729,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1029,15Y BGTB 29/10/2029,Treasury Bond,A,2688.0,2026-12-24,https://www.dse.com.bd/company/TB15Y1029,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0929,15Y BGTB 24/09/2029,Treasury Bond,A,2682.5,2026-12-24,https://www.dse.com.bd/company/TB15Y0929,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0829,15Y BGTB 27/08/2029,Treasury Bond,A,2682.25,2026-12-24,https://www.dse.com.bd/company/TB15Y0829,https://www.dse.com.bd/companies,2026-12-25
+SAMORITA,Samorita Hospital Limited,Services & Real Estate,B,2655.35,2026-12-24,https://www.dse.com.bd/company/SAMORITA,https://www.dse.com.bd/companies,2026-12-25
+MONNOCERA,Monno Ceramic Industries Ltd.,Ceramics Sector,B,2625.61,2026-12-24,https://www.dse.com.bd/company/MONNOCERA,https://www.dse.com.bd/companies,2026-12-25
+MAGURAPLEX,Magura Multiplex PLC.,Paper & Printing,A,2623.6,2026-12-24,https://www.dse.com.bd/company/MAGURAPLEX,https://www.dse.com.bd/companies,2026-12-25
+ISLAMIINS,Islami Insurance Bangladesh Limited,Insurance,A,2622.22,2026-12-24,https://www.dse.com.bd/company/ISLAMIINS,https://www.dse.com.bd/companies,2026-12-25
+SANDHANINS,Sandhani Life Insurance Company Ltd.,Insurance,A,2610.83,2026-12-24,https://www.dse.com.bd/company/SANDHANINS,https://www.dse.com.bd/companies,2026-12-25
+NAHEEACP,Nahee Aluminum Composite Panel PLC.,Engineering,B,2597.69,2026-12-24,https://www.dse.com.bd/company/NAHEEACP,https://www.dse.com.bd/companies,2026-12-25
+KARNAPHULI,Karnaphuli Insurance PLC,Insurance,A,2589.35,2026-12-24,https://www.dse.com.bd/company/KARNAPHULI,https://www.dse.com.bd/companies,2026-12-25
+UNITEDINS,United Insurance Company Ltd.,Insurance,A,2585.45,2026-12-24,https://www.dse.com.bd/company/UNITEDINS,https://www.dse.com.bd/companies,2026-12-25
+EASTLAND,Eastland Insurance PLC.,Insurance,A,2583.52,2026-12-24,https://www.dse.com.bd/company/EASTLAND,https://www.dse.com.bd/companies,2026-12-25
+GHAIL,Golden Harvest Agro Industries Ltd.,Food & Allied,B,2568.47,2026-12-24,https://www.dse.com.bd/company/GHAIL,https://www.dse.com.bd/companies,2026-12-25
+PARAMOUNT,Paramount Insurance PLC.,Insurance,A,2545.63,2026-12-24,https://www.dse.com.bd/company/PARAMOUNT,https://www.dse.com.bd/companies,2026-12-25
+BARKAPOWER,Baraka Power Limited,Fuel & Power,Z,2543.03,2026-12-24,https://www.dse.com.bd/company/BARKAPOWER,https://www.dse.com.bd/companies,2026-12-25
+UNIONINS,Union Insurance PLC.,Insurance,A,2516.92,2026-12-24,https://www.dse.com.bd/company/UNIONINS,https://www.dse.com.bd/companies,2026-12-25
+APEXFOODS,Apex Foods Limited,Food & Allied,A,2491.38,2026-12-24,https://www.dse.com.bd/company/APEXFOODS,https://www.dse.com.bd/companies,2026-12-25
+SIMTEX,Simtex Industries PLC.,Textile,A,2467.46,2026-12-24,https://www.dse.com.bd/company/SIMTEX,https://www.dse.com.bd/companies,2026-12-25
+PENINSULA,The Peninsula Chittagong PLC,Travel & Leisure,B,2456.4,2026-12-24,https://www.dse.com.bd/company/PENINSULA,https://www.dse.com.bd/companies,2026-12-25
+RUPALIINS,Rupali Insurance Company Ltd.,Insurance,A,2439.11,2026-12-24,https://www.dse.com.bd/company/RUPALIINS,https://www.dse.com.bd/companies,2026-12-25
+FBFIF,First Bangladesh Fixed Income Fund,Mutual Funds,A,2406.06,2026-12-24,https://www.dse.com.bd/company/FBFIF,https://www.dse.com.bd/companies,2026-12-25
+NITOLINS,Nitol Insurance PLC.,Insurance,A,2393.76,2026-12-24,https://www.dse.com.bd/company/NITOLINS,https://www.dse.com.bd/companies,2026-12-25
+SAIFPOWER,SAIF Powertec Limited,Services & Real Estate,Z,2389.83,2026-12-24,https://www.dse.com.bd/company/SAIFPOWER,https://www.dse.com.bd/companies,2026-12-25
+ACFL,Aman Cotton Fibrous PLC.,Textile,A,2349.42,2026-12-24,https://www.dse.com.bd/company/ACFL,https://www.dse.com.bd/companies,2026-12-25
+INTRACO,Intraco Refueling Station PLC,Fuel & Power,B,2336.14,2026-12-24,https://www.dse.com.bd/company/INTRACO,https://www.dse.com.bd/companies,2026-12-25
+EIL,Express Insurance Limited,Insurance,B,2327.55,2026-12-24,https://www.dse.com.bd/company/EIL,https://www.dse.com.bd/companies,2026-12-25
+ATLASBANG,Atlas Bangladesh Ltd.,Engineering,Z,2318.9,2026-12-24,https://www.dse.com.bd/company/ATLASBANG,https://www.dse.com.bd/companies,2026-12-25
+EMERALDOIL,Emerald Oil Industries Ltd.,Food & Allied,Z,2300.05,2026-12-24,https://www.dse.com.bd/company/EMERALDOIL,https://www.dse.com.bd/companies,2026-12-25
+FIRSTSBANK,First Security Islami Bank PLC.,Bank,Z,2295.46,2026-12-24,https://www.dse.com.bd/company/FIRSTSBANK,https://www.dse.com.bd/companies,2026-12-25
+RUPALILIFE,Rupali Life Insurance PLC,Insurance,A,2293.09,2026-12-24,https://www.dse.com.bd/company/RUPALILIFE,https://www.dse.com.bd/companies,2026-12-25
+KTL,Kattali Textile Limited,Textile,Z,2291.21,2026-12-24,https://www.dse.com.bd/company/KTL,https://www.dse.com.bd/companies,2026-12-25
+ALLTEX,Alltex Industries Ltd.,Textile,Z,2272.3,2026-12-24,https://www.dse.com.bd/company/ALLTEX,https://www.dse.com.bd/companies,2026-12-25
+BGIC,Bangladesh General Insurance Company PLC.,Insurance,A,2247.53,2026-12-24,https://www.dse.com.bd/company/BGIC,https://www.dse.com.bd/companies,2026-12-25
+ASIAPACINS,Asia Pacific General Insurance PLC,Insurance,A,2227.61,2026-12-24,https://www.dse.com.bd/company/ASIAPACINS,https://www.dse.com.bd/companies,2026-12-25
+REPUBLIC,Republic Insurance PLC.,Insurance,A,2215.52,2026-12-24,https://www.dse.com.bd/company/REPUBLIC,https://www.dse.com.bd/companies,2026-12-25
+FEDERALINS,Federal Insurance PLC,Insurance,A,2209.33,2026-12-24,https://www.dse.com.bd/company/FEDERALINS,https://www.dse.com.bd/companies,2026-12-25
+GRAMEENS2,Grameen One : Scheme Two,Mutual Funds,A,2207.01,2026-12-24,https://www.dse.com.bd/company/GRAMEENS2,https://www.dse.com.bd/companies,2026-12-25
+MEGHNALIFE,Meghna Life Insurance PLC,Insurance,A,2205.07,2026-12-24,https://www.dse.com.bd/company/MEGHNALIFE,https://www.dse.com.bd/companies,2026-12-25
+ETL,Evince Textiles Limited,Textile,B,2204.93,2026-12-24,https://www.dse.com.bd/company/ETL,https://www.dse.com.bd/companies,2026-12-25
+BDLAMPS,Bangladesh Lamps PLC,Engineering,A,2186.64,2026-12-24,https://www.dse.com.bd/company/BDLAMPS,https://www.dse.com.bd/companies,2026-12-25
+FORTUNE,Fortune Shoes Limited,Tannery Industries,Z,2184.48,2026-12-24,https://www.dse.com.bd/company/FORTUNE,https://www.dse.com.bd/companies,2026-12-25
+STANDARINS,Standard Insurance PLC.,Insurance,A,2173.49,2026-12-24,https://www.dse.com.bd/company/STANDARINS,https://www.dse.com.bd/companies,2026-12-25
+PROVATIINS,Provati Insurance PLC.,Insurance,A,2132.52,2026-12-24,https://www.dse.com.bd/company/PROVATIINS,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0628,15Y BGTB 19/06/2028,Treasury Bond,A,2110.8,2026-12-24,https://www.dse.com.bd/company/TB15Y0628,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0528,15Y BGTB 22/05/2028,Treasury Bond,A,2104.0,2026-12-24,https://www.dse.com.bd/company/TB15Y0528,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0428,15Y BGTB 17/04/2028,Treasury Bond,A,2096.2,2026-12-24,https://www.dse.com.bd/company/TB15Y0428,https://www.dse.com.bd/companies,2026-12-25
+SONALIANSH,Sonali Aansh Industries Limited,Jute,A,2074.14,2026-12-24,https://www.dse.com.bd/company/SONALIANSH,https://www.dse.com.bd/companies,2026-12-25
+NPOLYMER,National Polymer Industries PLC.,Engineering,B,2072.74,2026-12-24,https://www.dse.com.bd/company/NPOLYMER,https://www.dse.com.bd/companies,2026-12-25
+SHEPHERD,Shepherd Industries PLC,Textile,B,2048.82,2026-12-24,https://www.dse.com.bd/company/SHEPHERD,https://www.dse.com.bd/companies,2026-12-25
+MONNOFABR,Monno Fabrics Limited,Textile,B,2035.5,2026-12-24,https://www.dse.com.bd/company/MONNOFABR,https://www.dse.com.bd/companies,2026-12-25
+NTLTUBES,National Tubes Limited,Engineering,B,2009.22,2026-12-24,https://www.dse.com.bd/company/NTLTUBES,https://www.dse.com.bd/companies,2026-12-25
+LRBDL,Lub-rref (Bangladesh) Limited,Fuel & Power,Z,2004.36,2026-12-24,https://www.dse.com.bd/company/LRBDL,https://www.dse.com.bd/companies,2026-12-25
+SALVO,Salvo Organic Industries PLC.,Pharmaceuticals & Chemicals,B,1976.69,2026-12-24,https://www.dse.com.bd/company/SALVO,https://www.dse.com.bd/companies,2026-12-25
+PRIMEINSUR,Prime Islami Insurance PLC,Insurance,A,1974.38,2026-12-24,https://www.dse.com.bd/company/PRIMEINSUR,https://www.dse.com.bd/companies,2026-12-25
+PHENIXINS,Phoenix Insurance PLC.,Insurance,A,1972.7,2026-12-24,https://www.dse.com.bd/company/PHENIXINS,https://www.dse.com.bd/companies,2026-12-25
+QUEENSOUTH,Queen South Textile Mills Limited,Textile,B,1968.56,2026-12-24,https://www.dse.com.bd/company/QUEENSOUTH,https://www.dse.com.bd/companies,2026-12-25
+DSSL,Dragon Sweater and Spinning Limited,Textile,B,1960.38,2026-12-24,https://www.dse.com.bd/company/DSSL,https://www.dse.com.bd/companies,2026-12-25
+TAKAFULINS,Takaful Islami Insurance PLC,Insurance,A,1954.74,2026-12-24,https://www.dse.com.bd/company/TAKAFULINS,https://www.dse.com.bd/companies,2026-12-25
+ICICL,Islami Commercial Insurance PLC.,Insurance,A,1945.07,2026-12-24,https://www.dse.com.bd/company/ICICL,https://www.dse.com.bd/companies,2026-12-25
+AGNISYSL,Agni Systems PLC.,IT Sector,B,1944.51,2026-12-24,https://www.dse.com.bd/company/AGNISYSL,https://www.dse.com.bd/companies,2026-12-25
+PURABIGEN,Purabi Gen. Insurance Company Ltd.,Insurance,A,1943.91,2026-12-24,https://www.dse.com.bd/company/PURABIGEN,https://www.dse.com.bd/companies,2026-12-25
+IBBLPBOND,IBBL Mudaraba Perpetual Bond,Corporate Bond,A,1935.0,2026-12-24,https://www.dse.com.bd/company/IBBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1231,20Y BGTB 28/12/2031,Treasury Bond,A,1930.78,2026-12-24,https://www.dse.com.bd/company/TB20Y1231,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1131,20Y BGTB 23/11/2031,Treasury Bond,A,1927.98,2026-12-24,https://www.dse.com.bd/company/TB20Y1131,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1031,20Y BGTB 26/10/2031,Treasury Bond,A,1925.88,2026-12-24,https://www.dse.com.bd/company/TB20Y1031,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0631,20Y BGTB 29/06/2031,Treasury Bond,A,1901.99,2026-12-24,https://www.dse.com.bd/company/TB20Y0631,https://www.dse.com.bd/companies,2026-12-25
+AAMRANET,aamra networks limited,IT Sector,Z,1878.19,2026-12-24,https://www.dse.com.bd/company/AAMRANET,https://www.dse.com.bd/companies,2026-12-25
+BDCOM,BDCOM Online Ltd.,IT Sector,A,1875.55,2026-12-24,https://www.dse.com.bd/company/BDCOM,https://www.dse.com.bd/companies,2026-12-25
+JANATAINS,Janata Insurance PLC,Insurance,A,1866.58,2026-12-24,https://www.dse.com.bd/company/JANATAINS,https://www.dse.com.bd/companies,2026-12-25
+BDFINANCE,Bangladesh Finance PLC.,Financial Institutions,Z,1863.54,2026-12-24,https://www.dse.com.bd/company/BDFINANCE,https://www.dse.com.bd/companies,2026-12-25
+DHAKAINS,Dhaka Insurance Limited,Insurance,A,1849.76,2026-12-24,https://www.dse.com.bd/company/DHAKAINS,https://www.dse.com.bd/companies,2026-12-25
+AL-HAJTEX,Al-Haj Textile Mills Limited,Textile,B,1841.86,2026-12-24,https://www.dse.com.bd/company/AL-HAJTEX,https://www.dse.com.bd/companies,2026-12-25
+WMSHIPYARD,Western Marine Shipyard Limited,Engineering,Z,1834.59,2026-12-24,https://www.dse.com.bd/company/WMSHIPYARD,https://www.dse.com.bd/companies,2026-12-25
+BDTHAIFOOD,BD Thai Food & Beverage Limited,Food & Allied,B,1817.45,2026-12-24,https://www.dse.com.bd/company/BDTHAIFOOD,https://www.dse.com.bd/companies,2026-12-25
+CONTININS,Continental Insurance PLC.,Insurance,B,1817.32,2026-12-24,https://www.dse.com.bd/company/CONTININS,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0531,20Y BGTB 25/05/2031,Treasury Bond,A,1798.3,2026-12-24,https://www.dse.com.bd/company/TB20Y0531,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0431,20Y BGTB 27/04/2031,Treasury Bond,A,1797.78,2026-12-24,https://www.dse.com.bd/company/TB20Y0431,https://www.dse.com.bd/companies,2026-12-25
+SONARBAINS,Sonar Bangla Insurance Ltd.,Insurance,A,1796.73,2026-12-24,https://www.dse.com.bd/company/SONARBAINS,https://www.dse.com.bd/companies,2026-12-25
+MHSML,Mozaffar Hossain Spinning Mills Ltd.,Textile,B,1787.58,2026-12-24,https://www.dse.com.bd/company/MHSML,https://www.dse.com.bd/companies,2026-12-25
+MERCINS,Mercantile Islami Insurance PLC,Insurance,A,1779.84,2026-12-24,https://www.dse.com.bd/company/MERCINS,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1033,20Y BGTB 23/10/2033,Treasury Bond,A,1762.35,2026-12-24,https://www.dse.com.bd/company/TB20Y1033,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0933,20Y BGTB 25/09/2033,Treasury Bond,A,1760.25,2026-12-24,https://www.dse.com.bd/company/TB20Y0933,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0733,20Y BGTB 24/07/2033,Treasury Bond,A,1759.65,2026-12-24,https://www.dse.com.bd/company/TB20Y0733,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0833,20Y BGTB 29/08/2033,Treasury Bond,A,1758.3,2026-12-24,https://www.dse.com.bd/company/TB20Y0833,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1233,20Y BGTB 26/12/2033,Treasury Bond,A,1755.75,2026-12-24,https://www.dse.com.bd/company/TB20Y1233,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1133,20Y BGTB 27/11/2033,Treasury Bond,A,1753.5,2026-12-24,https://www.dse.com.bd/company/TB20Y1133,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0134,20Y BGTB 29/01/2034,Treasury Bond,A,1752.3,2026-12-24,https://www.dse.com.bd/company/TB20Y0134,https://www.dse.com.bd/companies,2026-12-25
+SICL,Sikder Insurance PLC.,Insurance,B,1752.0,2026-12-24,https://www.dse.com.bd/company/SICL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0234,20Y BGTB 26/02/2034,Treasury Bond,A,1751.85,2026-12-24,https://www.dse.com.bd/company/TB20Y0234,https://www.dse.com.bd/companies,2026-12-25
+AMBEEPHA,Ambee Pharmaceuticals PLC,Pharmaceuticals & Chemicals,A,1749.84,2026-12-24,https://www.dse.com.bd/company/AMBEEPHA,https://www.dse.com.bd/companies,2026-12-25
+GLOBALINS,Global Insurance PLC,Insurance,A,1739.67,2026-12-24,https://www.dse.com.bd/company/GLOBALINS,https://www.dse.com.bd/companies,2026-12-25
+TILIL,Trust Islami Life Insurance PLC.,Insurance,B,1732.0,2026-12-24,https://www.dse.com.bd/company/TILIL,https://www.dse.com.bd/companies,2026-12-25
+NORTHRNINS,Northern Islami Insurance PLC.,Insurance,A,1728.99,2026-12-24,https://www.dse.com.bd/company/NORTHRNINS,https://www.dse.com.bd/companies,2026-12-25
+RDFOOD,Rangpur Dairy & Food Products Ltd.,Food & Allied,B,1717.01,2026-12-24,https://www.dse.com.bd/company/RDFOOD,https://www.dse.com.bd/companies,2026-12-25
+AMCL(PRAN),Agricultural Marketing Company Ltd. (Pran),Food & Allied,A,1696.0,2026-12-24,https://www.dse.com.bd/company/AMCL(PRAN),https://www.dse.com.bd/companies,2026-12-25
+NAVANACNG,Navana CNG Limited,Engineering,A,1692.38,2026-12-24,https://www.dse.com.bd/company/NAVANACNG,https://www.dse.com.bd/companies,2026-12-25
+GIB,Global Islami Bank PLC,Bank,Z,1678.65,2026-12-24,https://www.dse.com.bd/company/GIB,https://www.dse.com.bd/companies,2026-12-25
+CLICL,Chartered Life Insurance PLC.,Insurance,B,1668.75,2026-12-24,https://www.dse.com.bd/company/CLICL,https://www.dse.com.bd/companies,2026-12-25
+SILVAPHL,Silva Pharmaceuticals Limited,Pharmaceuticals & Chemicals,B,1665.3,2026-12-24,https://www.dse.com.bd/company/SILVAPHL,https://www.dse.com.bd/companies,2026-12-25
+EGEN,eGeneration PLC.,IT Sector,B,1665.0,2026-12-24,https://www.dse.com.bd/company/EGEN,https://www.dse.com.bd/companies,2026-12-25
+SUNLIFEINS,Sunlife Insurance Company Limited,Insurance,B,1662.87,2026-12-24,https://www.dse.com.bd/company/SUNLIFEINS,https://www.dse.com.bd/companies,2026-12-25
+SSSTEEL,S. S. Steel Limited,Engineering,Z,1643.17,2026-12-24,https://www.dse.com.bd/company/SSSTEEL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0331,20Y BGTB 23/03/2031,Treasury Bond,A,1641.92,2026-12-24,https://www.dse.com.bd/company/TB20Y0331,https://www.dse.com.bd/companies,2026-12-25
+COPPERTECH,Coppertech Industries Limited,Engineering,B,1638.0,2026-12-24,https://www.dse.com.bd/company/COPPERTECH,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0329,20Y BGTB 25/03/2029,Treasury Bond,A,1634.4,2026-12-24,https://www.dse.com.bd/company/TB20Y0329,https://www.dse.com.bd/companies,2026-12-25
+SINOBANGLA,Sinobangla Industries Ltd.,Miscellaneous,A,1626.83,2026-12-24,https://www.dse.com.bd/company/SINOBANGLA,https://www.dse.com.bd/companies,2026-12-25
+RAHIMTEXT,Rahim Textile Mills PLC.,Textile,A,1626.12,2026-12-24,https://www.dse.com.bd/company/RAHIMTEXT,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0931,20Y BGTB 28/09/2031,Treasury Bond,A,1611.75,2026-12-24,https://www.dse.com.bd/company/TB20Y0931,https://www.dse.com.bd/companies,2026-12-25
+SILCOPHL,Silco Pharmaceuticals Limited,Pharmaceuticals & Chemicals,B,1609.01,2026-12-24,https://www.dse.com.bd/company/SILCOPHL,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0129,15Y BGTB 29/01/2029,Treasury Bond,A,1605.75,2026-12-24,https://www.dse.com.bd/company/TB15Y0129,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1228,15Y BGTB 26/12/2028,Treasury Bond,A,1605.3,2026-12-24,https://www.dse.com.bd/company/TB15Y1228,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0229,15Y BGTB 26/02/2029,Treasury Bond,A,1605.3,2026-12-24,https://www.dse.com.bd/company/TB15Y0229,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1128,15Y BGTB 27/11/2028,Treasury Bond,A,1602.0,2026-12-24,https://www.dse.com.bd/company/TB15Y1128,https://www.dse.com.bd/companies,2026-12-25
+PHARMAID,Pharma Aids Limited,Pharmaceuticals & Chemicals,A,1601.81,2026-12-24,https://www.dse.com.bd/company/PHARMAID,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1028,15Y BGTB 23/10/2028,Treasury Bond,A,1601.4,2026-12-24,https://www.dse.com.bd/company/TB15Y1028,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0928,15Y BGTB 25/09/2028,Treasury Bond,A,1598.25,2026-12-24,https://www.dse.com.bd/company/TB15Y0928,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0828,15Y BGTB 29/08/2028,Treasury Bond,A,1594.05,2026-12-24,https://www.dse.com.bd/company/TB15Y0828,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0429,20Y BGTB 29/04/2029,Treasury Bond,A,1591.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0429,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0728,15Y BGTB 24/07/2028,Treasury Bond,A,1588.65,2026-12-24,https://www.dse.com.bd/company/TB15Y0728,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0831,20Y BGTB 24/08/2031,Treasury Bond,A,1576.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0831,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0731,20Y BGTB 27/07/2031,Treasury Bond,A,1561.8,2026-12-24,https://www.dse.com.bd/company/TB20Y0731,https://www.dse.com.bd/companies,2026-12-25
+UNIONBANK,Union Bank PLC.,Bank,Z,1554.42,2026-12-24,https://www.dse.com.bd/company/UNIONBANK,https://www.dse.com.bd/companies,2026-12-25
+RINGSHINE,Ring Shine Textiles Limited,Textile,Z,1550.97,2026-12-24,https://www.dse.com.bd/company/RINGSHINE,https://www.dse.com.bd/companies,2026-12-25
+AOL,Associated Oxygen Limited,Fuel & Power,Z,1547.93,2026-12-24,https://www.dse.com.bd/company/AOL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0231,20Y BGTB 23/02/2031,Treasury Bond,A,1537.2,2026-12-24,https://www.dse.com.bd/company/TB20Y0231,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0131,20Y BGTB 26/01/2031,Treasury Bond,A,1536.9,2026-12-24,https://www.dse.com.bd/company/TB20Y0131,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1229,20Y BGTB 23/12/2029,Treasury Bond,A,1531.65,2026-12-24,https://www.dse.com.bd/company/TB20Y1229,https://www.dse.com.bd/companies,2026-12-25
+ICBIBANK,ICB Islamic Bank Limited,Bank,Z,1528.82,2026-12-24,https://www.dse.com.bd/company/ICBIBANK,https://www.dse.com.bd/companies,2026-12-25
+GOLDENSON,Golden Son Ltd.,Engineering,Z,1511.22,2026-12-24,https://www.dse.com.bd/company/GOLDENSON,https://www.dse.com.bd/companies,2026-12-25
+DGIC,Desh General Insurance Company Limited,Insurance,B,1508.0,2026-12-24,https://www.dse.com.bd/company/DGIC,https://www.dse.com.bd/companies,2026-12-25
+RENWICKJA,Renwick Jajneswar & Co (Bd) Ltd.,Engineering,Z,1505.4,2026-12-24,https://www.dse.com.bd/company/RENWICKJA,https://www.dse.com.bd/companies,2026-12-25
+IBP,Indo-Bangla Pharmaceuticals Limited,Pharmaceuticals & Chemicals,B,1499.05,2026-12-24,https://www.dse.com.bd/company/IBP,https://www.dse.com.bd/companies,2026-12-25
+FUWANGCER,Fu-Wang Ceramic Industries Ltd.,Ceramics Sector,B,1471.71,2026-12-24,https://www.dse.com.bd/company/FUWANGCER,https://www.dse.com.bd/companies,2026-12-25
+APEXTANRY,Apex Tannery Limited,Tannery Industries,Z,1452.37,2026-12-24,https://www.dse.com.bd/company/APEXTANRY,https://www.dse.com.bd/companies,2026-12-25
+RANFOUNDRY,Rangpur Foundry Ltd.,Engineering,A,1425.0,2026-12-24,https://www.dse.com.bd/company/RANFOUNDRY,https://www.dse.com.bd/companies,2026-12-25
+RAHIMAFOOD,Rahima Food Corporation Limited,Food & Allied,Z,1412.01,2026-12-24,https://www.dse.com.bd/company/RAHIMAFOOD,https://www.dse.com.bd/companies,2026-12-25
+DULAMIACOT,Dulamia Cotton Spinning Mills Ltd.,Textile,Z,1409.31,2026-12-24,https://www.dse.com.bd/company/DULAMIACOT,https://www.dse.com.bd/companies,2026-12-25
+UTTARAFIN,Uttara Finance and Investments Limited,Financial Institutions,Z,1406.85,2026-12-24,https://www.dse.com.bd/company/UTTARAFIN,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0529,20Y BGTB 27/05/2029,Treasury Bond,A,1404.46,2026-12-24,https://www.dse.com.bd/company/TB20Y0529,https://www.dse.com.bd/companies,2026-12-25
+MEGHNAINS,Meghna Insurance PLC.,Insurance,A,1392.0,2026-12-24,https://www.dse.com.bd/company/MEGHNAINS,https://www.dse.com.bd/companies,2026-12-25
+SHYAMPSUG,Shyampur Sugar Mills Ltd.,Food & Allied,Z,1390.5,2026-12-24,https://www.dse.com.bd/company/SHYAMPSUG,https://www.dse.com.bd/companies,2026-12-25
+BBS,Bangladesh Building Systems PLC.,Engineering,Z,1384.9,2026-12-24,https://www.dse.com.bd/company/BBS,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0229,20Y BGTB 25/02/2029,Treasury Bond,A,1359.38,2026-12-24,https://www.dse.com.bd/company/TB20Y0229,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0129,20Y BGTB 28/01/2029,Treasury Bond,A,1356.88,2026-12-24,https://www.dse.com.bd/company/TB20Y0129,https://www.dse.com.bd/companies,2026-12-25
+YPL,Yeakin Polymer Limited,Engineering,Z,1356.06,2026-12-24,https://www.dse.com.bd/company/YPL,https://www.dse.com.bd/companies,2026-12-25
+BDTHAI,Bd.Thai Aluminium Ltd.,Engineering,Z,1354.42,2026-12-24,https://www.dse.com.bd/company/BDTHAI,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1228,20Y BGTB 24/12/2028,Treasury Bond,A,1354.0,2026-12-24,https://www.dse.com.bd/company/TB20Y1228,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1128,20Y BGTB 26/11/2028,Treasury Bond,A,1351.25,2026-12-24,https://www.dse.com.bd/company/TB20Y1128,https://www.dse.com.bd/companies,2026-12-25
+VAMLRBBF,Vanguard AML Rupali Bank Balanced Fund,Mutual Funds,A,1349.33,2026-12-24,https://www.dse.com.bd/company/VAMLRBBF,https://www.dse.com.bd/companies,2026-12-25
+DELTASPINN,Delta Spinners Ltd.,Textile,Z,1348.5,2026-12-24,https://www.dse.com.bd/company/DELTASPINN,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1028,20Y BGTB 29/10/2028,Treasury Bond,A,1348.0,2026-12-24,https://www.dse.com.bd/company/TB20Y1028,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0928,20Y BGTB 24/09/2028,Treasury Bond,A,1344.63,2026-12-24,https://www.dse.com.bd/company/TB20Y0928,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0828,20Y BGTB 27/08/2028,Treasury Bond,A,1341.13,2026-12-24,https://www.dse.com.bd/company/TB20Y0828,https://www.dse.com.bd/companies,2026-12-25
+VFSTDL,VFS Thread Dyeing Limited,Textile,B,1340.87,2026-12-24,https://www.dse.com.bd/company/VFSTDL,https://www.dse.com.bd/companies,2026-12-25
+LRGLOBMF1,LR Global Bangladesh Mutual Fund One,Mutual Funds,A,1337.65,2026-12-24,https://www.dse.com.bd/company/LRGLOBMF1,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0728,20Y BGTB 23/07/2028,Treasury Bond,A,1335.88,2026-12-24,https://www.dse.com.bd/company/TB20Y0728,https://www.dse.com.bd/companies,2026-12-25
+GHCL,Global Heavy Chemicals Limited,Pharmaceuticals & Chemicals,Z,1332.0,2026-12-24,https://www.dse.com.bd/company/GHCL,https://www.dse.com.bd/companies,2026-12-25
+GBBPOWER,GBB Power Ltd.,Fuel & Power,Z,1323.45,2026-12-24,https://www.dse.com.bd/company/GBBPOWER,https://www.dse.com.bd/companies,2026-12-25
+SALAMCRST,S. Alam Cold Rolled Steels Ltd.,Engineering,Z,1318.17,2026-12-24,https://www.dse.com.bd/company/SALAMCRST,https://www.dse.com.bd/companies,2026-12-25
+AGRANINS,Agrani Insurance PLC.,Insurance,A,1311.08,2026-12-24,https://www.dse.com.bd/company/AGRANINS,https://www.dse.com.bd/companies,2026-12-25
+LIBRAINFU,Libra Infusions Limited,Pharmaceuticals & Chemicals,Z,1303.07,2026-12-24,https://www.dse.com.bd/company/LIBRAINFU,https://www.dse.com.bd/companies,2026-12-25
+CAPITECGBF,Capitec Grameen Bank Growth Fund,Mutual Funds,A,1292.14,2026-12-24,https://www.dse.com.bd/company/CAPITECGBF,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1230,20Y BGTB 29/12/2030,Treasury Bond,A,1279.38,2026-12-24,https://www.dse.com.bd/company/TB20Y1230,https://www.dse.com.bd/companies,2026-12-25
+NFML,National Feed Mill Limited,Miscellaneous,B,1279.05,2026-12-24,https://www.dse.com.bd/company/NFML,https://www.dse.com.bd/companies,2026-12-25
+TOSRIFA,Tosrifa Industries PLC.,Textile,B,1278.12,2026-12-24,https://www.dse.com.bd/company/TOSRIFA,https://www.dse.com.bd/companies,2026-12-25
+ADVENT,Advent Pharma Limited,Pharmaceuticals & Chemicals,Z,1275.92,2026-12-24,https://www.dse.com.bd/company/ADVENT,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1130,20Y BGTB 24/11/2030,Treasury Bond,A,1273.88,2026-12-24,https://www.dse.com.bd/company/TB20Y1130,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1029,20Y BGTB 28/10/2029,Treasury Bond,A,1271.88,2026-12-24,https://www.dse.com.bd/company/TB20Y1029,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0730,20Y BGTB 29/07/2030,Treasury Bond,A,1266.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0730,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0830,20Y BGTB 25/08/2030,Treasury Bond,A,1265.63,2026-12-24,https://www.dse.com.bd/company/TB20Y0830,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1030,20Y BGTB 27/10/2030,Treasury Bond,A,1265.5,2026-12-24,https://www.dse.com.bd/company/TB20Y1030,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0930,20Y BGTB 29/09/2030,Treasury Bond,A,1265.38,2026-12-24,https://www.dse.com.bd/company/TB20Y0930,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0729,20Y BGTB 29/07/2029,Treasury Bond,A,1263.25,2026-12-24,https://www.dse.com.bd/company/TB20Y0729,https://www.dse.com.bd/companies,2026-12-25
+HAKKANIPUL,Hakkani Pulp & Paper Mills PLC.,Paper & Printing,B,1259.7,2026-12-24,https://www.dse.com.bd/company/HAKKANIPUL,https://www.dse.com.bd/companies,2026-12-25
+DACCADYE,The Dacca Dyeing & Manufacturing Co.Ltd.,Textile,Z,1255.01,2026-12-24,https://www.dse.com.bd/company/DACCADYE,https://www.dse.com.bd/companies,2026-12-25
+MIRACLEIND,Miracle Industries Ltd.,Miscellaneous,Z,1243.2,2026-12-24,https://www.dse.com.bd/company/MIRACLEIND,https://www.dse.com.bd/companies,2026-12-25
+GLDNJMF,ICB AMCL CMSF Golden Jubilee Mutual Fund,Mutual Funds,A,1210.0,2026-12-24,https://www.dse.com.bd/company/GLDNJMF,https://www.dse.com.bd/companies,2026-12-25
+MONNOAGML,Monno Agro & General Machinery Limited,Engineering,B,1193.35,2026-12-24,https://www.dse.com.bd/company/MONNOAGML,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0333,20Y BGTB 27/03/2033,Treasury Bond,A,1179.2,2026-12-24,https://www.dse.com.bd/company/TB20Y0333,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0433,20Y BGTB 24/04/2033,Treasury Bond,A,1177.8,2026-12-24,https://www.dse.com.bd/company/TB20Y0433,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0233,20Y BGTB 27/02/2033,Treasury Bond,A,1177.4,2026-12-24,https://www.dse.com.bd/company/TB20Y0233,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0533,20Y BGTB 29/05/2033,Treasury Bond,A,1175.7,2026-12-24,https://www.dse.com.bd/company/TB20Y0533,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0633,20Y BGTB 26/06/2033,Treasury Bond,A,1174.8,2026-12-24,https://www.dse.com.bd/company/TB20Y0633,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0133,20Y BGTB 23/01/2033,Treasury Bond,A,1167.9,2026-12-24,https://www.dse.com.bd/company/TB20Y0133,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1232,20Y BGTB 26/12/2032,Treasury Bond,A,1159.5,2026-12-24,https://www.dse.com.bd/company/TB20Y1232,https://www.dse.com.bd/companies,2026-12-25
+FAREASTLIF,Fareast Islami Life Insurance Co. Ltd.,Insurance,Z,1158.51,2026-12-24,https://www.dse.com.bd/company/FAREASTLIF,https://www.dse.com.bd/companies,2026-12-25
+OIMEX,Oimex Electrode Limited,Engineering,Z,1154.74,2026-12-24,https://www.dse.com.bd/company/OIMEX,https://www.dse.com.bd/companies,2026-12-25
+AIL,Alif Industries Limited,Textile,Z,1153.64,2026-12-24,https://www.dse.com.bd/company/AIL,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1132,20Y BGTB 28/11/2032,Treasury Bond,A,1151.0,2026-12-24,https://www.dse.com.bd/company/TB20Y1132,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1032,20Y BGTB 25/10/2032,Treasury Bond,A,1145.5,2026-12-24,https://www.dse.com.bd/company/TB20Y1032,https://www.dse.com.bd/companies,2026-12-25
+ISLAMICFIN,Islamic Finance & Investment PLC.,Financial Institutions,Z,1122.61,2026-12-24,https://www.dse.com.bd/company/ISLAMICFIN,https://www.dse.com.bd/companies,2026-12-25
+SKTRIMS,SK Trims & Industries Limited,Miscellaneous,Z,1109.57,2026-12-24,https://www.dse.com.bd/company/SKTRIMS,https://www.dse.com.bd/companies,2026-12-25
+PRIMELIFE,Prime Islami Life Insurance Ltd.,Insurance,B,1092.62,2026-12-24,https://www.dse.com.bd/company/PRIMELIFE,https://www.dse.com.bd/companies,2026-12-25
+ALIF,Alif Manufacturing Company Ltd.,Textile,Z,1091.69,2026-12-24,https://www.dse.com.bd/company/ALIF,https://www.dse.com.bd/companies,2026-12-25
+GENNEXT,Generation Next Fashions Limited,Textile,Z,1088.94,2026-12-24,https://www.dse.com.bd/company/GENNEXT,https://www.dse.com.bd/companies,2026-12-25
+HAMI,Hami Industries PLC,Miscellaneous,Z,1074.92,2026-12-24,https://www.dse.com.bd/company/HAMI,https://www.dse.com.bd/companies,2026-12-25
+SAMATALETH,Samata Leather Complex Ltd.,Tannery Industries,B,1072.25,2026-12-24,https://www.dse.com.bd/company/SAMATALETH,https://www.dse.com.bd/companies,2026-12-25
+MAKSONSPIN,Maksons Spinning Mills PLC.,Textile,Z,1072.05,2026-12-24,https://www.dse.com.bd/company/MAKSONSPIN,https://www.dse.com.bd/companies,2026-12-25
+DSHGARME,Desh Garments Ltd.,Textile,B,1054.28,2026-12-24,https://www.dse.com.bd/company/DSHGARME,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0328,15Y BGTB 20/03/2028,Treasury Bond,A,1045.2,2026-12-24,https://www.dse.com.bd/company/TB15Y0328,https://www.dse.com.bd/companies,2026-12-25
+ARAMIT,Aramit Limited,Miscellaneous,A,1041.6,2026-12-24,https://www.dse.com.bd/company/ARAMIT,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0228,15Y BGTB 20/02/2028,Treasury Bond,A,1041.3,2026-12-24,https://www.dse.com.bd/company/TB15Y0228,https://www.dse.com.bd/companies,2026-12-25
+TB15Y0128,15Y BGTB 16/01/2028,Treasury Bond,A,1036.9,2026-12-24,https://www.dse.com.bd/company/TB15Y0128,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1227,15Y BGTB 19/12/2027,Treasury Bond,A,1033.3,2026-12-24,https://www.dse.com.bd/company/TB15Y1227,https://www.dse.com.bd/companies,2026-12-25
+ACTIVEFINE,Active Fine Chemicals Limited,Pharmaceuticals & Chemicals,Z,1031.73,2026-12-24,https://www.dse.com.bd/company/ACTIVEFINE,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1127,15Y BGTB 21/11/2027,Treasury Bond,A,1029.6,2026-12-24,https://www.dse.com.bd/company/TB15Y1127,https://www.dse.com.bd/companies,2026-12-25
+TB15Y1027,15Y BGTB 17/10/2027,Treasury Bond,A,1025.7,2026-12-24,https://www.dse.com.bd/company/TB15Y1027,https://www.dse.com.bd/companies,2026-12-25
+GEMINISEA,Gemini Sea Food PLC,Food & Allied,Z,1025.65,2026-12-24,https://www.dse.com.bd/company/GEMINISEA,https://www.dse.com.bd/companies,2026-12-25
+BANGAS,Bangas Ltd.,Food & Allied,B,1021.7,2026-12-24,https://www.dse.com.bd/company/BANGAS,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0230,20Y BGTB 24/02/2030,Treasury Bond,A,1018.5,2026-12-24,https://www.dse.com.bd/company/TB20Y0230,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0330,20Y BGTB 24/03/2030,Treasury Bond,A,1018.3,2026-12-24,https://www.dse.com.bd/company/TB20Y0330,https://www.dse.com.bd/companies,2026-12-25
+POPULAR1MF,Popular Life First Mutual Fund,Mutual Funds,A,1016.9,2026-12-24,https://www.dse.com.bd/company/POPULAR1MF,https://www.dse.com.bd/companies,2026-12-25
+TRUSTB1MF,Trust Bank 1st Mutual Fund,Mutual Funds,A,1001.84,2026-12-24,https://www.dse.com.bd/company/TRUSTB1MF,https://www.dse.com.bd/companies,2026-12-25
+KPPL,Khulna Printing & Packaging Limited,Paper & Printing,Z,986.04,2026-12-24,https://www.dse.com.bd/company/KPPL,https://www.dse.com.bd/companies,2026-12-25
+OAL,Olympic Accessories Limited,Engineering,Z,983.26,2026-12-24,https://www.dse.com.bd/company/OAL,https://www.dse.com.bd/companies,2026-12-25
+ZEALBANGLA,Zeal Bangla Sugar Mills Ltd.,Food & Allied,Z,978.0,2026-12-24,https://www.dse.com.bd/company/ZEALBANGLA,https://www.dse.com.bd/companies,2026-12-25
+CENTRALPHL,Central Pharmaceuticals Limited,Pharmaceuticals & Chemicals,Z,970.39,2026-12-24,https://www.dse.com.bd/company/CENTRALPHL,https://www.dse.com.bd/companies,2026-12-25
+AAMRATECH,aamra technologies limited,IT Sector,Z,964.14,2026-12-24,https://www.dse.com.bd/company/AAMRATECH,https://www.dse.com.bd/companies,2026-12-25
+PHPMF1,PHP First Mutual Fund,Mutual Funds,A,958.44,2026-12-24,https://www.dse.com.bd/company/PHPMF1,https://www.dse.com.bd/companies,2026-12-25
+1JANATAMF,First Janata Bank Mutual Fund,Mutual Funds,A,956.75,2026-12-24,https://www.dse.com.bd/company/1JANATAMF,https://www.dse.com.bd/companies,2026-12-25
+MEGHNAPET,Meghna Pet Industries Ltd.,Food & Allied,Z,952.8,2026-12-24,https://www.dse.com.bd/company/MEGHNAPET,https://www.dse.com.bd/companies,2026-12-25
+BDAUTOCA,Bangladesh Autocars Ltd.,Engineering,B,950.86,2026-12-24,https://www.dse.com.bd/company/BDAUTOCA,https://www.dse.com.bd/companies,2026-12-25
+BEACHHATCH,Beach Hatchery Ltd.,Food & Allied,Z,923.24,2026-12-24,https://www.dse.com.bd/company/BEACHHATCH,https://www.dse.com.bd/companies,2026-12-25
+MEGHNACEM,Meghna Cement Mills PLC.,Cement,Z,887.64,2026-12-24,https://www.dse.com.bd/company/MEGHNACEM,https://www.dse.com.bd/companies,2026-12-25
+FUWANGFOOD,Fu Wang Food Ltd.,Food & Allied,Z,864.55,2026-12-24,https://www.dse.com.bd/company/FUWANGFOOD,https://www.dse.com.bd/companies,2026-12-25
+REGENTTEX,Regent Textile Mills Limited,Textile,Z,848.84,2026-12-24,https://www.dse.com.bd/company/REGENTTEX,https://www.dse.com.bd/companies,2026-12-25
+USMANIAGL,Usmania Glass Sheet Factory Limited,Miscellaneous,Z,846.17,2026-12-24,https://www.dse.com.bd/company/USMANIAGL,https://www.dse.com.bd/companies,2026-12-25
+APOLOISPAT,Appollo Ispat Complex Limited,Engineering,Z,842.75,2026-12-24,https://www.dse.com.bd/company/APOLOISPAT,https://www.dse.com.bd/companies,2026-12-25
+HFL,Hamid Fabrics PLC,Textile,Z,837.73,2026-12-24,https://www.dse.com.bd/company/HFL,https://www.dse.com.bd/companies,2026-12-25
+UNIONCAP,Union Capital Limited,Financial Institutions,Z,828.35,2026-12-24,https://www.dse.com.bd/company/UNIONCAP,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0629,20Y BGTB 24/06/2029,Treasury Bond,A,827.2,2026-12-24,https://www.dse.com.bd/company/TB20Y0629,https://www.dse.com.bd/companies,2026-12-25
+PDL,Pacific Denims Limited,Textile,Z,825.98,2026-12-24,https://www.dse.com.bd/company/PDL,https://www.dse.com.bd/companies,2026-12-25
+ICBAGRANI1,ICB AMCL First Agrani Bank Mutual Fund,Mutual Funds,A,824.47,2026-12-24,https://www.dse.com.bd/company/ICBAGRANI1,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0430,20Y BGTB 28/04/2030,Treasury Bond,A,813.76,2026-12-24,https://www.dse.com.bd/company/TB20Y0430,https://www.dse.com.bd/companies,2026-12-25
+ABB1STMF,AB Bank 1st Mutual fund,Mutual Funds,A,812.91,2026-12-24,https://www.dse.com.bd/company/ABB1STMF,https://www.dse.com.bd/companies,2026-12-25
+EXIM1STMF,EXIM Bank 1st Mutual Fund,Mutual Funds,A,802.24,2026-12-24,https://www.dse.com.bd/company/EXIM1STMF,https://www.dse.com.bd/companies,2026-12-25
+DESHBANDHU,Deshbandhu Polymer Limited,Engineering,Z,797.75,2026-12-24,https://www.dse.com.bd/company/DESHBANDHU,https://www.dse.com.bd/companies,2026-12-25
+SEMLIBBLSF,SEML IBBL Shariah Fund,Mutual Funds,A,780.0,2026-12-24,https://www.dse.com.bd/company/SEMLIBBLSF,https://www.dse.com.bd/companies,2026-12-25
+MBL1STMF,MBL 1st Mutual Fund,Mutual Funds,A,770.0,2026-12-24,https://www.dse.com.bd/company/MBL1STMF,https://www.dse.com.bd/companies,2026-12-25
+CAPMIBBLMF,CAPM IBBL Islamic Mutual Fund,Mutual Funds,A,768.82,2026-12-24,https://www.dse.com.bd/company/CAPMIBBLMF,https://www.dse.com.bd/companies,2026-12-25
+STYLECRAFT,Stylecraft Limited,Textile,Z,763.66,2026-12-24,https://www.dse.com.bd/company/STYLECRAFT,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0530,20Y BGTB 26/05/2030,Treasury Bond,A,762.53,2026-12-24,https://www.dse.com.bd/company/TB20Y0530,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0630,20Y BGTB 23/06/2030,Treasury Bond,A,760.43,2026-12-24,https://www.dse.com.bd/company/TB20Y0630,https://www.dse.com.bd/companies,2026-12-25
+GREENDELMF,Green Delta Mutual Fund,Mutual Funds,A,750.0,2026-12-24,https://www.dse.com.bd/company/GREENDELMF,https://www.dse.com.bd/companies,2026-12-25
+SAFKOSPINN,Safko Spinnings Mills Ltd.,Textile,Z,746.54,2026-12-24,https://www.dse.com.bd/company/SAFKOSPINN,https://www.dse.com.bd/companies,2026-12-25
+VAMLBDMF1,Vanguard AML BD Finance Mutual Fund One,Mutual Funds,A,740.67,2026-12-24,https://www.dse.com.bd/company/VAMLBDMF1,https://www.dse.com.bd/companies,2026-12-25
+PRIME1ICBA,Prime Bank 1st ICB AMCL Mutual Fund,Mutual Funds,A,740.0,2026-12-24,https://www.dse.com.bd/company/PRIME1ICBA,https://www.dse.com.bd/companies,2026-12-25
+INTECH,Intech Limited,IT Sector,Z,720.39,2026-12-24,https://www.dse.com.bd/company/INTECH,https://www.dse.com.bd/companies,2026-12-25
+ICB3RDNRB,ICB AMCL Third NRB Mutual Fund,Mutual Funds,A,720.0,2026-12-24,https://www.dse.com.bd/company/ICB3RDNRB,https://www.dse.com.bd/companies,2026-12-25
+AIBL1STIMF,AIBL 1st Islamic Mutual Fund,Mutual Funds,A,720.0,2026-12-24,https://www.dse.com.bd/company/AIBL1STIMF,https://www.dse.com.bd/companies,2026-12-25
+ICBSONALI1,ICB AMCL Sonali Bank Limited 1st Mutual Fund,Mutual Funds,A,720.0,2026-12-24,https://www.dse.com.bd/company/ICBSONALI1,https://www.dse.com.bd/companies,2026-12-25
+EBLNRBMF,EBL NRB Mutual Fund,Mutual Funds,A,717.64,2026-12-24,https://www.dse.com.bd/company/EBLNRBMF,https://www.dse.com.bd/companies,2026-12-25
+TUNGHAI,Tung Hai Knitting & Dyeing Limited,Textile,Z,714.58,2026-12-24,https://www.dse.com.bd/company/TUNGHAI,https://www.dse.com.bd/companies,2026-12-25
+RELIANCE1,Reliance One the first scheme of Reliance Insurance Mutual Fund,Mutual Funds,A,713.9,2026-12-24,https://www.dse.com.bd/company/RELIANCE1,https://www.dse.com.bd/companies,2026-12-25
+IFIC1STMF,IFIC Bank 1st Mutual Fund,Mutual Funds,A,692.24,2026-12-24,https://www.dse.com.bd/company/IFIC1STMF,https://www.dse.com.bd/companies,2026-12-25
+NCCBLMF1,NCCBL Mutual Fund-1,Mutual Funds,A,683.57,2026-12-24,https://www.dse.com.bd/company/NCCBLMF1,https://www.dse.com.bd/companies,2026-12-25
+AFCAGRO,AFC Agro Biotech Ltd.,Pharmaceuticals & Chemicals,Z,679.78,2026-12-24,https://www.dse.com.bd/company/AFCAGRO,https://www.dse.com.bd/companies,2026-12-25
+ZAHINTEX,Zahintex Industries Limited,Textile,Z,662.81,2026-12-24,https://www.dse.com.bd/company/ZAHINTEX,https://www.dse.com.bd/companies,2026-12-25
+MIDASFIN,MIDAS Financing PLC.,Financial Institutions,Z,661.91,2026-12-24,https://www.dse.com.bd/company/MIDASFIN,https://www.dse.com.bd/companies,2026-12-25
+RSRMSTEEL,Ratanpur Steel Re-Rolling Mills Limited,Engineering,Z,657.73,2026-12-24,https://www.dse.com.bd/company/RSRMSTEEL,https://www.dse.com.bd/companies,2026-12-25
+FAMILYTEX,Familytex (BD) Limited,Textile,Z,637.49,2026-12-24,https://www.dse.com.bd/company/FAMILYTEX,https://www.dse.com.bd/companies,2026-12-25
+PRIMEFIN,Prime Finance & Investment Ltd.,Financial Institutions,Z,627.71,2026-12-24,https://www.dse.com.bd/company/PRIMEFIN,https://www.dse.com.bd/companies,2026-12-25
+EBL1STMF,EBL First Mutual Fund,Mutual Funds,A,622.44,2026-12-24,https://www.dse.com.bd/company/EBL1STMF,https://www.dse.com.bd/companies,2026-12-25
+DBH1STMF,DBH First Mutual Fund,Mutual Funds,A,612.0,2026-12-24,https://www.dse.com.bd/company/DBH1STMF,https://www.dse.com.bd/companies,2026-12-25
+PRIMETEX,Prime Textile Spinning Mills Limited,Textile,Z,599.74,2026-12-24,https://www.dse.com.bd/company/PRIMETEX,https://www.dse.com.bd/companies,2026-12-25
+IFILISLMF1,IFIL Islamic Mutual Fund-1,Mutual Funds,A,590.0,2026-12-24,https://www.dse.com.bd/company/IFILISLMF1,https://www.dse.com.bd/companies,2026-12-25
+PBLPBOND,Pubali Bank Perpetual Bond,Corporate Bond,A,590.0,2026-12-24,https://www.dse.com.bd/company/PBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+MEGCONMILK,Meghna Condensed Milk Industries Ltd.,Food & Allied,Z,576.0,2026-12-24,https://www.dse.com.bd/company/MEGCONMILK,https://www.dse.com.bd/companies,2026-12-25
+IBBL2PBOND,IBBL 2nd Perpetual Mudaraba Bond,Corporate Bond,N,576.0,2026-12-24,https://www.dse.com.bd/company/IBBL2PBOND,https://www.dse.com.bd/companies,2026-12-25
+ICBAMCL2ND,ICB AMCL Second Mutual Fund,Mutual Funds,A,570.0,2026-12-24,https://www.dse.com.bd/company/ICBAMCL2ND,https://www.dse.com.bd/companies,2026-12-25
+PROGRESLIF,Progressive Life Insurance Co. Ltd.,Insurance,Z,564.2,2026-12-24,https://www.dse.com.bd/company/PROGRESLIF,https://www.dse.com.bd/companies,2026-12-25
+PHOENIXFIN,Phoenix Finance and Investments Ltd.,Financial Institutions,Z,563.97,2026-12-24,https://www.dse.com.bd/company/PHOENIXFIN,https://www.dse.com.bd/companies,2026-12-25
+PADMALIFE,Padma Islami Life Insurance Limited,Insurance,Z,563.76,2026-12-24,https://www.dse.com.bd/company/PADMALIFE,https://www.dse.com.bd/companies,2026-12-25
+1STPRIMFMF,Prime Finance First Mutual Fund,Mutual Funds,A,554.0,2026-12-24,https://www.dse.com.bd/company/1STPRIMFMF,https://www.dse.com.bd/companies,2026-12-25
+BAYLEASING,Bay Leasing & Investment Limited,Financial Institutions,Z,549.46,2026-12-24,https://www.dse.com.bd/company/BAYLEASING,https://www.dse.com.bd/companies,2026-12-25
+SEMLFBSLGF,SEML FBLSL Growth Fund,Mutual Funds,A,547.08,2026-12-24,https://www.dse.com.bd/company/SEMLFBSLGF,https://www.dse.com.bd/companies,2026-12-25
+MITHUNKNIT,Mithun Knitting and Dyeing Ltd.,Textile,Z,539.35,2026-12-24,https://www.dse.com.bd/company/MITHUNKNIT,https://www.dse.com.bd/companies,2026-12-25
+METROSPIN,Metro Spinning Ltd.,Textile,Z,536.77,2026-12-24,https://www.dse.com.bd/company/METROSPIN,https://www.dse.com.bd/companies,2026-12-25
+PF1STMF,Phoenix Finance 1st Mutual Fund,Mutual Funds,A,534.0,2026-12-24,https://www.dse.com.bd/company/PF1STMF,https://www.dse.com.bd/companies,2026-12-25
+SJIBLPBOND,SJIBL Mudaraba Perpetual Bond,Corporate Bond,A,533.0,2026-12-24,https://www.dse.com.bd/company/SJIBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0628,20Y BGTB 25/06/2028,Treasury Bond,A,532.8,2026-12-24,https://www.dse.com.bd/company/TB20Y0628,https://www.dse.com.bd/companies,2026-12-25
+HRTEX,H.R.Textile Ltd.,Textile,Z,531.83,2026-12-24,https://www.dse.com.bd/company/HRTEX,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0528,20Y BGTB 28/05/2028,Treasury Bond,A,531.3,2026-12-24,https://www.dse.com.bd/company/TB20Y0528,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0428,20Y BGTB 23/04/2028,Treasury Bond,A,529.05,2026-12-24,https://www.dse.com.bd/company/TB20Y0428,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0328,20Y BGTB 27/03/2028,Treasury Bond,A,527.4,2026-12-24,https://www.dse.com.bd/company/TB20Y0328,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0228,20Y BGTB 27/02/2028,Treasury Bond,A,525.6,2026-12-24,https://www.dse.com.bd/company/TB20Y0228,https://www.dse.com.bd/companies,2026-12-25
+ICBEPMF1S1,ICB Employees Provident MF 1: Scheme 1,Mutual Funds,A,525.0,2026-12-24,https://www.dse.com.bd/company/ICBEPMF1S1,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0128,20Y BGTB 23/01/2028,Treasury Bond,A,523.8,2026-12-24,https://www.dse.com.bd/company/TB20Y0128,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1227,20Y BGTB 26/12/2027,Treasury Bond,A,522.65,2026-12-24,https://www.dse.com.bd/company/TB20Y1227,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0827,20Y BGTB 29/08/2027,Treasury Bond,A,522.0,2026-12-24,https://www.dse.com.bd/company/TB20Y0827,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1127,20Y BGTB 28/11/2027,Treasury Bond,A,521.65,2026-12-24,https://www.dse.com.bd/company/TB20Y1127,https://www.dse.com.bd/companies,2026-12-25
+TB20Y1027,20Y BGTB 24/10/2027,Treasury Bond,A,520.85,2026-12-24,https://www.dse.com.bd/company/TB20Y1027,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0727,20Y BGTB 25/07/2027,Treasury Bond,A,520.45,2026-12-24,https://www.dse.com.bd/company/TB20Y0727,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0927,20Y BGTB 26/09/2027,Treasury Bond,A,520.1,2026-12-24,https://www.dse.com.bd/company/TB20Y0927,https://www.dse.com.bd/companies,2026-12-25
+TALLUSPIN,Tallu Spinning Mills Ltd.,Textile,Z,518.15,2026-12-24,https://www.dse.com.bd/company/TALLUSPIN,https://www.dse.com.bd/companies,2026-12-25
+ANLIMAYARN,Anlimayarn Dyeing Ltd.,Textile,Z,516.38,2026-12-24,https://www.dse.com.bd/company/ANLIMAYARN,https://www.dse.com.bd/companies,2026-12-25
+BDSERVICE,Bangladesh Services Ltd.,Travel & Leisure,Z,508.5,2026-12-24,https://www.dse.com.bd/company/BDSERVICE,https://www.dse.com.bd/companies,2026-12-25
+CNATEX,C & A Textiles Limited,Textile,Z,502.56,2026-12-24,https://www.dse.com.bd/company/CNATEX,https://www.dse.com.bd/companies,2026-12-25
+ZAHEENSPIN,Zaheen Spinning PLC.,Textile,Z,489.46,2026-12-24,https://www.dse.com.bd/company/ZAHEENSPIN,https://www.dse.com.bd/companies,2026-12-25
+BDWELDING,Bangladesh Welding Electrodes Ltd.,Fuel & Power,Z,476.84,2026-12-24,https://www.dse.com.bd/company/BDWELDING,https://www.dse.com.bd/companies,2026-12-25
+GSPFINANCE,GSP Finance Company (Bangladesh) PLC.,Financial Institutions,Z,471.21,2026-12-24,https://www.dse.com.bd/company/GSPFINANCE,https://www.dse.com.bd/companies,2026-12-25
+MBPLCPBOND,Mercantile Bank Perpetual Bond,Corporate Bond,A,470.0,2026-12-24,https://www.dse.com.bd/company/MBPLCPBOND,https://www.dse.com.bd/companies,2026-12-25
+AZIZPIPES,Aziz Pipes Ltd.,Engineering,Z,466.27,2026-12-24,https://www.dse.com.bd/company/AZIZPIPES,https://www.dse.com.bd/companies,2026-12-25
+ILFSL,International Leasing & Financial Services Limited,Financial Institutions,Z,465.8,2026-12-24,https://www.dse.com.bd/company/ILFSL,https://www.dse.com.bd/companies,2026-12-25
+SEB1PBOND,Southeast Bank 1st Perpetual Bond,Corporate Bond,A,438.0,2026-12-24,https://www.dse.com.bd/company/SEB1PBOND,https://www.dse.com.bd/companies,2026-12-25
+ISNLTD,Information Services Network Ltd.,IT Sector,Z,437.89,2026-12-24,https://www.dse.com.bd/company/ISNLTD,https://www.dse.com.bd/companies,2026-12-25
+FIRSTFIN,First Finance Limited,Financial Institutions,Z,426.76,2026-12-24,https://www.dse.com.bd/company/FIRSTFIN,https://www.dse.com.bd/companies,2026-12-25
+AIBLPBOND,AIBL Mudaraba Perpetual Bond,Corporate Bond,A,420.0,2026-12-24,https://www.dse.com.bd/company/AIBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+FASFIN,FAS Finance & Investment Limited,Financial Institutions,Z,372.69,2026-12-24,https://www.dse.com.bd/company/FASFIN,https://www.dse.com.bd/companies,2026-12-25
+CAPMBDBLMF,CAPM BDBL Mutual Fund 01,Mutual Funds,A,360.94,2026-12-24,https://www.dse.com.bd/company/CAPMBDBLMF,https://www.dse.com.bd/companies,2026-12-25
+BANKASI1PB,Bank Asia 1st Perpetual Bond,Corporate Bond,N,360.67,2026-12-24,https://www.dse.com.bd/company/BANKASI1PB,https://www.dse.com.bd/companies,2026-12-25
+FAREASTFIN,Fareast Finance & Investment Limited,Financial Institutions,Z,344.53,2026-12-24,https://www.dse.com.bd/company/FAREASTFIN,https://www.dse.com.bd/companies,2026-12-25
+PLFSL,Peoples Leasing and Fin. Services Ltd.,Financial Institutions,Z,342.53,2026-12-24,https://www.dse.com.bd/company/PLFSL,https://www.dse.com.bd/companies,2026-12-25
+BIFC,Bangladesh Industrial Fin. Co. Ltd.,Financial Institutions,Z,342.31,2026-12-24,https://www.dse.com.bd/company/BIFC,https://www.dse.com.bd/companies,2026-12-25
+NEWLINE,New Line Clothings Limited,Textile,Z,337.69,2026-12-24,https://www.dse.com.bd/company/NEWLINE,https://www.dse.com.bd/companies,2026-12-25
+STANCERAM,Standard Ceramic Industries Ltd.,Ceramics Sector,Z,336.6,2026-12-24,https://www.dse.com.bd/company/STANCERAM,https://www.dse.com.bd/companies,2026-12-25
+ARAMITCEM,Aramit Cement Limited,Cement,Z,311.7,2026-12-24,https://www.dse.com.bd/company/ARAMITCEM,https://www.dse.com.bd/companies,2026-12-25
+JUTESPINN,Jute Spinners Ltd.,Jute,Z,304.3,2026-12-24,https://www.dse.com.bd/company/JUTESPINN,https://www.dse.com.bd/companies,2026-12-25
+SAVAREFR,Savar Refractories Limited,Miscellaneous,Z,300.15,2026-12-24,https://www.dse.com.bd/company/SAVAREFR,https://www.dse.com.bd/companies,2026-12-25
+NURANI,Nurani Dyeing & Sweater Limited,Textile,Z,282.04,2026-12-24,https://www.dse.com.bd/company/NURANI,https://www.dse.com.bd/companies,2026-12-25
+UCB2PBOND,UCB 2nd Perpetual Bond,Corporate Bond,A,282.0,2026-12-24,https://www.dse.com.bd/company/UCB2PBOND,https://www.dse.com.bd/companies,2026-12-25
+APSCLBOND,APSCL Non-Convertible and Fully Redeemable Coupon Bearing Bond,Corporate Bond,A,259.0,2026-12-24,https://www.dse.com.bd/company/APSCLBOND,https://www.dse.com.bd/companies,2026-12-25
+SHURWID,Shurwid Industries Limited,Engineering,Z,258.15,2026-12-24,https://www.dse.com.bd/company/SHURWID,https://www.dse.com.bd/companies,2026-12-25
+DBLPBOND,Dhaka Bank Perpetual Bond,Corporate Bond,A,223.4,2026-12-24,https://www.dse.com.bd/company/DBLPBOND,https://www.dse.com.bd/companies,2026-12-25
+PREMIERLEA,Premier Leasing & Finance Limited,Financial Institutions,Z,212.75,2026-12-24,https://www.dse.com.bd/company/PREMIERLEA,https://www.dse.com.bd/companies,2026-12-25
+NORTHERN,Northern Jute Manufacturing Co. Ltd.,Jute,Z,176.29,2026-12-24,https://www.dse.com.bd/company/NORTHERN,https://www.dse.com.bd/companies,2026-12-25
+DEBBXDENIM,Beximco Denims Ltd.(Deb-14%),Debenture,A,174.0,2026-12-24,https://www.dse.com.bd/company/DEBBXDENIM,https://www.dse.com.bd/companies,2026-12-25
+PREBPBOND,Premier Bank Perpetual Bond,Corporate Bond,A,172.0,2026-12-24,https://www.dse.com.bd/company/PREBPBOND,https://www.dse.com.bd/companies,2026-12-25
+DEBBXTEX,Beximco Textiles Ltd.(Deb-14%),Debenture,A,124.8,2026-12-24,https://www.dse.com.bd/company/DEBBXTEX,https://www.dse.com.bd/companies,2026-12-25
+DEBBXKNI,Beximco Knitting Ltd.(Deb-14%),Debenture,A,90.0,2026-12-24,https://www.dse.com.bd/company/DEBBXKNI,https://www.dse.com.bd/companies,2026-12-25
+DEBARACEM,Aramit Cement Ltd.(Deb-14%),Debenture,A,83.93,2026-12-24,https://www.dse.com.bd/company/DEBARACEM,https://www.dse.com.bd/companies,2026-12-25
+DEBBXFISH,Beximco Fisheries Ltd.(Deb-14%),Debenture,A,33.4,2026-12-24,https://www.dse.com.bd/company/DEBBXFISH,https://www.dse.com.bd/companies,2026-12-25
+TB20Y0829,20Y BGTB 26/08/2029,Treasury Bond,A,30.07,2026-12-24,https://www.dse.com.bd/company/TB20Y0829,https://www.dse.com.bd/companies,2026-12-25
+DEBBDWELD,BD Welding Electrodes Ltd.(Deb-15%),Debenture,A,11.35,2026-12-24,https://www.dse.com.bd/company/DEBBDWELD,https://www.dse.com.bd/companies,2026-12-25
+DEBBDZIPP,Bangladesh Zipper Ind. Ltd.(Deb-14%),Debenture,A,0.0,2026-12-24,https://www.dse.com.bd/company/DEBBDZIPP,https://www.dse.com.bd/companies,2026-12-25
+DEBBDLUGG,Bangladesh Luggage Ind. Ltd.(Deb-14%),Debenture,A,0.0,2026-12-24,https://www.dse.com.bd/company/DEBBDLUGG,https://www.dse.com.bd/companies,2026-12-25
